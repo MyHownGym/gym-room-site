@@ -31,7 +31,7 @@ export default function LegalPage() {
 						)}</p>
 						<p><strong>{tr('Activité', 'Activity')} :</strong> {tr('coaching sportif et préparation physique', 'sports coaching and physical preparation')}</p>
 						<p><strong>{tr('Numéro IDE', 'IDE number')} :</strong> CHE-215.381.829</p>
-						<p><strong>{tr('Lieux d’activité', 'Places of activity')} :</strong> {tr('Gym Room (Versoix), Fitness Campus (Lancy), Coach Room (Genève) et à domicile', 'Gym Room (Versoix), Fitness Campus (Lancy), Coach Room (Geneva) and at home')}</p>
+						<p><strong>{tr('Lieux d’activité', 'Places of activity')} :</strong> {tr('Gym Room (Versoix), Coach Room (Genève) et à domicile', 'Gym Room (Versoix), Coach Room (Geneva) and at home')}</p>
 						<p><strong>{tr('Contact', 'Contact')} :</strong> {tr('via le formulaire de réservation ou la page contact du site', 'via the booking form or the contact page of the site')}</p>
 					</div>
 					<div className="legal-block">
