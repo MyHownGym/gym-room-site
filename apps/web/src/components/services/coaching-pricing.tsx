@@ -8,7 +8,7 @@ type Audience = 'solo' | 'duo';
 const durations: Months[] = [1, 3, 6];
 
 /**
- * Single session: CHF 150 solo, CHF 180 duo. Packs: 119 / 109 / 99 (duo 149 / 139 / 129).
+ * Single session: CHF 129 solo, CHF 159 duo. Packs: 119 / 109 / 99 (duo 149 / 139 / 129).
  * Subscriptions sit just under the matching pack because of the monthly commitment:
  * 115 / 105 / 95 per session (duo 145 / 135 / 125), then lower for 3 and 6 months.
  */
@@ -72,8 +72,8 @@ const packs = [
 		perSession: 119,
 		duoPerSession: 149,
 		duoTotal: 745,
-		save: '21 %',
-		duoSave: '17 %',
+		save: '8 %',
+		duoSave: '6 %',
 		sessions: 5,
 		valid: { fr: '2 mois', en: '2 months' },
 		blurb: { fr: 'Cinq séances à utiliser à votre rythme.', en: 'Five sessions to use at your own pace.' },
@@ -86,8 +86,8 @@ const packs = [
 		perSession: 109,
 		duoPerSession: 139,
 		duoTotal: 1390,
-		save: '27 %',
-		duoSave: '23 %',
+		save: '16 %',
+		duoSave: '13 %',
 		sessions: 10,
 		valid: { fr: '4 mois', en: '4 months' },
 		featured: true,
@@ -107,8 +107,8 @@ const packs = [
 		perSession: 99,
 		duoPerSession: 129,
 		duoTotal: 2580,
-		save: '34 %',
-		duoSave: '28 %',
+		save: '23 %',
+		duoSave: '19 %',
 		sessions: 20,
 		valid: { fr: '6 mois', en: '6 months' },
 		blurb: { fr: 'Vingt séances pour un accompagnement sur la durée.', en: 'Twenty sessions for long-term support.' },
@@ -139,7 +139,7 @@ export function CoachingPricing() {
 		subscriptions.map(() => 1),
 	);
 	const duo = audience === 'duo';
-	const sessionValue = duo ? 180 : 150;
+	const sessionValue = duo ? 159 : 129;
 
 	return (
 		<div className="offer-block">
