@@ -8,9 +8,9 @@ type Audience = 'solo' | 'duo';
 const durations: Months[] = [1, 3, 6];
 
 /**
- * Solo session reference is CHF 150. Duo reference is CHF 180 (×1.2).
- * Monthly prices keep that exact ratio so the 3- and 6-month reductions
- * stay identical to the solo cards (4 % / 8 %, 4 % / 8 %, 5 % / 9 %).
+ * Single session: CHF 150 solo, CHF 180 duo. Packs: 119 / 109 / 99 (duo 149 / 139 / 129).
+ * Subscriptions sit just under the matching pack because of the monthly commitment:
+ * 115 / 105 / 95 per session (duo 145 / 135 / 125), then lower for 3 and 6 months.
  */
 const subscriptions = [
 	{
@@ -26,8 +26,8 @@ const subscriptions = [
 			fr: 'Une séance à deux par semaine, même cadre, même suivi.',
 			en: 'One session for two per week, same structure, same follow-up.',
 		},
-		prices: { 1: 520, 3: 500, 6: 480 } as Record<Months, number>,
-		duoPrices: { 1: 624, 3: 600, 6: 576 } as Record<Months, number>,
+		prices: { 1: 460, 3: 440, 6: 420 } as Record<Months, number>,
+		duoPrices: { 1: 580, 3: 560, 6: 540 } as Record<Months, number>,
 	},
 	{
 		name: { fr: 'Abonnement Pro', en: 'Pro subscription' },
@@ -43,8 +43,8 @@ const subscriptions = [
 			fr: 'Deux séances à deux par semaine pour progresser plus vite.',
 			en: 'Two sessions for two per week to progress faster.',
 		},
-		prices: { 1: 960, 3: 920, 6: 880 } as Record<Months, number>,
-		duoPrices: { 1: 1152, 3: 1104, 6: 1056 } as Record<Months, number>,
+		prices: { 1: 840, 3: 800, 6: 760 } as Record<Months, number>,
+		duoPrices: { 1: 1080, 3: 1040, 6: 1000 } as Record<Months, number>,
 	},
 	{
 		name: { fr: 'Abonnement Premium', en: 'Premium subscription' },
@@ -59,8 +59,8 @@ const subscriptions = [
 			fr: 'Trois séances à deux par semaine, pour un rythme soutenu.',
 			en: 'Three sessions for two per week, for a sustained rhythm.',
 		},
-		prices: { 1: 1320, 3: 1260, 6: 1200 } as Record<Months, number>,
-		duoPrices: { 1: 1584, 3: 1512, 6: 1440 } as Record<Months, number>,
+		prices: { 1: 1140, 3: 1080, 6: 1020 } as Record<Months, number>,
+		duoPrices: { 1: 1500, 3: 1440, 6: 1380 } as Record<Months, number>,
 	},
 ];
 
@@ -69,11 +69,11 @@ const packs = [
 		name: { fr: 'Pack Basic', en: 'Basic pack' },
 		duoName: { fr: 'Duo Coaching (pack 5 séances)', en: 'Duo Coaching (5-session pack)' },
 		icons: 1,
-		perSession: 140,
-		duoPerSession: 170,
-		duoTotal: 850,
-		save: '7 %',
-		duoSave: '6 %',
+		perSession: 119,
+		duoPerSession: 149,
+		duoTotal: 745,
+		save: '21 %',
+		duoSave: '17 %',
 		sessions: 5,
 		valid: { fr: '2 mois', en: '2 months' },
 		blurb: { fr: 'Cinq séances à utiliser à votre rythme.', en: 'Five sessions to use at your own pace.' },
@@ -83,11 +83,11 @@ const packs = [
 		name: { fr: 'Pack Pro', en: 'Pro pack' },
 		duoName: { fr: 'Duo Coaching (pack 10 séances)', en: 'Duo Coaching (10-session pack)' },
 		icons: 2,
-		perSession: 130,
-		duoPerSession: 160,
-		duoTotal: 1600,
-		save: '13 %',
-		duoSave: '11 %',
+		perSession: 109,
+		duoPerSession: 139,
+		duoTotal: 1390,
+		save: '27 %',
+		duoSave: '23 %',
 		sessions: 10,
 		valid: { fr: '4 mois', en: '4 months' },
 		featured: true,
@@ -104,11 +104,11 @@ const packs = [
 		name: { fr: 'Pack Premium', en: 'Premium pack' },
 		duoName: { fr: 'Duo Coaching (pack 20 séances)', en: 'Duo Coaching (20-session pack)' },
 		icons: 3,
-		perSession: 120,
-		duoPerSession: 150,
-		duoTotal: 3000,
-		save: '20 %',
-		duoSave: '17 %',
+		perSession: 99,
+		duoPerSession: 129,
+		duoTotal: 2580,
+		save: '34 %',
+		duoSave: '28 %',
 		sessions: 20,
 		valid: { fr: '6 mois', en: '6 months' },
 		blurb: { fr: 'Vingt séances pour un accompagnement sur la durée.', en: 'Twenty sessions for long-term support.' },
