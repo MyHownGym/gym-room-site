@@ -87,7 +87,7 @@ export default function StudioPage() {
 					<h2>Avenue Choiseul 19a</h2>
 					<p>1290 Versoix, {tr('Genève', 'Geneva')}</p>
 					<p><a href="tel:+41767124806">076 712 48 06</a> ({tr('WhatsApp uniquement', 'WhatsApp only')})</p>
-					<p>24/7. {tr('Sur rendez-vous uniquement', 'By appointment only')}</p>
+					<p>{tr('Sur rendez-vous uniquement', 'By appointment only')}</p>
 				</div>
 				<a className="button primary" href="https://gym-room.setmore.com/" target="_blank" rel="noreferrer">{tr('Réserver une visite', 'Book a visit')}</a>
 			</section>

@@ -34,7 +34,7 @@ export function Hero() {
 						<aside className="studio-panel">
 							<p className="eyebrow">{tr('Studio', 'Studio')}</p>
 							<h2>Avenue Choiseul 19a</h2>
-							<p><a href="tel:+41767124806">076 712 48 06</a><br />24/7<br />{tr('Sur rendez-vous uniquement', 'By appointment only')}</p>
+							<p><a href="tel:+41767124806">076 712 48 06</a><br />{tr('Sur rendez-vous uniquement', 'By appointment only')}</p>
 							<a href="#contact">{tr('Voir les infos de contact', 'See contact info')}</a>
 						</aside>
 					</div>

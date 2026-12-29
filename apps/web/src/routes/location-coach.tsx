@@ -34,7 +34,7 @@ export default function LocationCoachPage() {
 		{
 			image: '/images/studio-nuit.webp',
 			title: tr('sur rendez-vous', 'by appointment'),
-			text: tr('Le studio s’ouvre sur réservation, 24/7, à l’horaire qui t’arrange.', 'The studio opens by booking, 24/7, at the time that suits you.'),
+			text: tr('Le studio s’ouvre sur réservation, à l’horaire qui t’arrange.', 'The studio opens by booking, at the time that suits you.'),
 		},
 	];
 

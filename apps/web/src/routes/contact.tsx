@@ -41,7 +41,7 @@ export default function ContactPage() {
 					</div>
 					<div className="contact-info-block">
 						<p className="eyebrow">{tr('Horaires', 'Hours')}</p>
-						<p>24/7</p>
+						<p>{tr('Sur rendez-vous uniquement', 'By appointment only')}</p>
 					</div>
 					<div className="contact-info-block">
 						<p className="eyebrow">{tr('Téléphone', 'Phone')}</p>

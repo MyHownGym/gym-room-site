@@ -40,7 +40,7 @@ export function SiteFooter() {
 				<div className="footer-map">
 					<p className="eyebrow">{tr('Localisation', 'Location')}</p>
 					<h3>Avenue Choiseul 19a, 1290 Versoix, {tr('Genève', 'Geneva')}</h3>
-					<p>24/7</p>
+					<p>{tr('Sur rendez-vous uniquement', 'By appointment only')}</p>
 					<iframe title={tr('Localisation de Gym Room', 'Gym Room location')} loading="lazy" src="https://maps.google.com/maps?q=Gym%20Room%2C%20Avenue%20Choiseul%2019a%2C%201290%20Versoix&t=&z=16&ie=UTF8&iwloc=&output=embed" />
 					<small>{tr('Aperçu Google Maps : ouvrez dans l’app pour l’itinéraire ou un zoom plus confortable.', 'Google Maps preview: open in the app for directions or a more comfortable zoom.')}</small>
 					<a className="button map-button" href={GOOGLE_MAPS_URL} target="_blank" rel="noreferrer">{tr('Ouvrir dans Google Maps', 'Open in Google Maps')} <ArrowRight size={16} /></a>

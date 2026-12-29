@@ -49,7 +49,7 @@ export function Contact() {
 					<span className="contact-icon"><Clock size={20} /></span>
 					<div>
 						<h3>{tr('Horaires', 'Hours')}</h3>
-						<p>24/7<br /><span>{tr('Sur rendez-vous uniquement', 'By appointment only')}</span></p>
+						<p><span>{tr('Sur rendez-vous uniquement', 'By appointment only')}</span></p>
 					</div>
 				</div>
 				<div className="whatsapp-wrap">

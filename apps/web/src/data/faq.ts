@@ -15,7 +15,7 @@ const FR: FaqEntry[] = [
 	},
 	{
 		question: 'Quels sont les horaires de Gym Room ?',
-		answer: 'Le studio est ouvert 24/7, sur rendez-vous uniquement.',
+		answer: 'Le studio est ouvert sur rendez-vous uniquement, à l’horaire convenu.',
 	},
 	{
 		question: 'Comment payer chez Gym Room ?',
@@ -112,7 +112,7 @@ const EN: FaqEntry[] = [
 	},
 	{
 		question: 'What are Gym Room’s opening hours?',
-		answer: 'The studio is open 24/7, by appointment only.',
+		answer: 'The studio is open by appointment only, at the agreed time.',
 	},
 	{
 		question: 'How do I pay at Gym Room?',
