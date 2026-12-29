@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLang } from '@/lib/i18n';
 import { getReviews } from '@/data/reviews';
+import { GOOGLE_MAPS_URL, GOOGLE_REVIEW_URL } from '@/lib/google-business';
 
 function Stars({ className }: { className?: string }) {
 	return (
@@ -181,6 +182,10 @@ export function Reviews() {
 						</figure>
 					))}
 				</div>
+			</div>
+			<div className="reviews-actions">
+				<a className="button primary" href={GOOGLE_REVIEW_URL} target="_blank" rel="noreferrer">{tr('Laisser un avis Google', 'Leave a Google review')}</a>
+				<a className="button map-button" href={GOOGLE_MAPS_URL} target="_blank" rel="noreferrer">{tr('Voir tous les avis', 'See all reviews')}</a>
 			</div>
 		</section>
 	);

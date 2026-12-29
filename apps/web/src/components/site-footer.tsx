@@ -1,4 +1,5 @@
 import { openCookiePreferences } from '@/lib/cookie-consent';
+import { GOOGLE_MAPS_URL } from '@/lib/google-business';
 import { ArrowRight } from 'lucide-react';
 import { useLang } from '@/lib/i18n';
 
@@ -40,9 +41,9 @@ export function SiteFooter() {
 					<p className="eyebrow">{tr('Localisation', 'Location')}</p>
 					<h3>Avenue Choiseul 19a, 1290 Versoix, {tr('Genève', 'Geneva')}</h3>
 					<p>24/7</p>
-					<iframe title={tr('Localisation de Gym Room', 'Gym Room location')} loading="lazy" src="https://maps.google.com/maps?q=Avenue%20Choiseul%2019a%20Versoix&t=&z=16&ie=UTF8&iwloc=&output=embed" />
+					<iframe title={tr('Localisation de Gym Room', 'Gym Room location')} loading="lazy" src="https://maps.google.com/maps?q=Gym%20Room%2C%20Avenue%20Choiseul%2019a%2C%201290%20Versoix&t=&z=16&ie=UTF8&iwloc=&output=embed" />
 					<small>{tr('Aperçu Google Maps : ouvrez dans l’app pour l’itinéraire ou un zoom plus confortable.', 'Google Maps preview: open in the app for directions or a more comfortable zoom.')}</small>
-					<a className="button map-button" href="https://www.google.com/maps/search/?api=1&query=Avenue+Choiseul+19a+Versoix" target="_blank" rel="noreferrer">{tr('Ouvrir dans Google Maps', 'Open in Google Maps')} <ArrowRight size={16} /></a>
+					<a className="button map-button" href={GOOGLE_MAPS_URL} target="_blank" rel="noreferrer">{tr('Ouvrir dans Google Maps', 'Open in Google Maps')} <ArrowRight size={16} /></a>
 				</div>
 			</div>
 			<div className="footer-bottom">

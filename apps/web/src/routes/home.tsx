@@ -6,6 +6,14 @@ import { Reviews } from '@/components/home/reviews';
 import { GymLab } from '@/components/home/gym-lab';
 import { Contact } from '@/components/home/contact';
 import { Reveal } from '@/components/shared/reveal';
+import { GOOGLE_MAPS_URL } from '@/lib/google-business';
+
+const SERVICES: [string, string][] = [
+	['Coaching sportif privé', '/coaching'],
+	['Duo coaching', '/coaching'],
+	['Gym Lab : tests de force et de performance', '/gym-lab'],
+	['Location de studio pour coachs', '/location-coach'],
+];
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
@@ -13,19 +21,34 @@ export function meta({ matches, location }: Route.MetaArgs) {
 		description: 'Petit espace, grand impact. Studio privé à Versoix dédié au coaching, au testing et à la location de studio pour coachs, sur rendez-vous.',
 		image: 'https://www.gym-room.ch/images/home-hero-main.jpg',
 		jsonLd: [
-			{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Gym Room' },
+			{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Gym Room', url: 'https://www.gym-room.ch/' },
 			{
 				'@context': 'https://schema.org',
-				'@type': 'ExerciseGym',
+				'@type': ['ExerciseGym', 'HealthClub'],
+				'@id': 'https://www.gym-room.ch/#gym-room',
 				name: 'Gym Room',
+				description: 'Studio privé de coaching sportif, Gym Lab (tests de force et de performance) et location de studio pour coachs à Versoix, Genève. Sur rendez-vous.',
+				url: 'https://www.gym-room.ch/',
+				image: ['https://www.gym-room.ch/images/home-hero-main.jpg'],
+				logo: 'https://www.gym-room.ch/favicon.png',
 				telephone: '+41767124806',
+				currenciesAccepted: 'CHF',
 				address: {
 					'@type': 'PostalAddress',
 					streetAddress: 'Avenue Choiseul 19a',
 					postalCode: '1290',
 					addressLocality: 'Versoix',
+					addressRegion: 'GE',
 					addressCountry: 'CH',
 				},
+				geo: { '@type': 'GeoCoordinates', latitude: 46.2887866, longitude: 6.162691 },
+				hasMap: GOOGLE_MAPS_URL,
+				sameAs: [GOOGLE_MAPS_URL],
+				areaServed: ['Versoix', 'Genthod', 'Bellevue', 'Mies', 'Coppet', 'Collex-Bossy', 'Genève'].map(name => ({ '@type': 'Place', name })),
+				makesOffer: SERVICES.map(([name, path]) => ({
+					'@type': 'Offer',
+					itemOffered: { '@type': 'Service', name, url: `https://www.gym-room.ch${path}` },
+				})),
 			},
 		],
 	});

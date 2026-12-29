@@ -657,3 +657,5 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 .store-button span{display:flex;flex-direction:column;line-height:1.15;text-align:left}
 .store-button small{font-size:10px}
 .store-button strong{font-size:16px;font-weight:600}
+
+.reviews-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px;padding:0 20px}.reviews-actions .map-button{margin-top:0;min-height:50px}
