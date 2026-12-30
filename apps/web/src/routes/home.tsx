@@ -3,6 +3,7 @@ import { seo } from '@/lib/page-meta';
 import { Hero } from '@/components/home/hero';
 import { Advantages } from '@/components/home/advantages';
 import { Reviews } from '@/components/home/reviews';
+import { HomeCoach } from '@/components/home/coach';
 import { GymLab } from '@/components/home/gym-lab';
 import { Contact } from '@/components/home/contact';
 import { Reveal } from '@/components/shared/reveal';
@@ -59,6 +60,7 @@ export default function HomePage() {
 		<main>
 			<Reveal direction="up"><Hero /></Reveal>
 			<Reveal direction="left"><Advantages /></Reveal>
+			<Reveal direction="right"><HomeCoach /></Reveal>
 			<Reveal direction="right"><Reviews /></Reveal>
 			<Reveal direction="left"><GymLab /></Reveal>
 			<Reveal direction="right"><Contact /></Reveal>

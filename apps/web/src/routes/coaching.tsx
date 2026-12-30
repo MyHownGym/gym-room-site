@@ -3,6 +3,7 @@ import { seo } from '@/lib/page-meta';
 import { useLang } from '@/lib/i18n';
 import { PageHero } from '@/components/shared/page-hero';
 import { FounderBoxes } from '@/components/services/founder-boxes';
+import { CoachReferences } from '@/components/shared/coach-references';
 import { CoachingPricing } from '@/components/services/coaching-pricing';
 import { Reveal } from '@/components/shared/reveal';
 import { StoresDialog, useGetTheApp } from '@/components/get-the-app';
@@ -55,6 +56,7 @@ export default function CoachingPage() {
 							'En juillet 2025, j’ai ouvert mon propre studio de coaching privé, Gym Room, l’aboutissement d’un rêve. Le studio repose sur le coaching privé ou semi-privé et le programme en ligne. Je propose aussi aux coachs qui souhaitent un cadre premium pour coacher leurs clients la location du studio.',
 							'In July 2025, I opened my own private coaching studio, Gym Room, the fulfilment of a dream. The studio is built on private or semi-private coaching and the online programme. I also offer studio rental to coaches who want a premium setting to coach their clients.',
 						)}</p>
+						<CoachReferences />
 					</div>
 				</div>
 				<FounderBoxes />
