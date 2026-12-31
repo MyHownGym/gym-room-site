@@ -10,6 +10,7 @@ export default {
 	prerender: isStatic ? [
 		'/',
 		'/coaching',
+		'/coach-sportif-geneve',
 		'/location-coach',
 		'/gym-lab',
 		'/studio',

@@ -17,6 +17,9 @@ type Pages = {
   "/coaching": {
     params: {};
   };
+  "/coach-sportif-geneve": {
+    params: {};
+  };
   "/location-coach": {
     params: {};
   };
@@ -60,7 +63,7 @@ type Pages = {
 type RouteFiles = {
   "root.tsx": {
     id: "root";
-    page: "/" | "/coaching" | "/location-coach" | "/gym-lab" | "/studio" | "/contact" | "/faq" | "/galerie" | "/blog" | "/blog/:slug" | "/mentions-legales" | "/politique-confidentialite" | "/sitemap.xml" | "/robots.txt";
+    page: "/" | "/coaching" | "/coach-sportif-geneve" | "/location-coach" | "/gym-lab" | "/studio" | "/contact" | "/faq" | "/galerie" | "/blog" | "/blog/:slug" | "/mentions-legales" | "/politique-confidentialite" | "/sitemap.xml" | "/robots.txt";
   };
   "routes/home.tsx": {
     id: "routes/home";
@@ -69,6 +72,10 @@ type RouteFiles = {
   "routes/coaching.tsx": {
     id: "routes/coaching";
     page: "/coaching";
+  };
+  "routes/coach-sportif-geneve.tsx": {
+    id: "routes/coach-sportif-geneve";
+    page: "/coach-sportif-geneve";
   };
   "routes/location-coach.tsx": {
     id: "routes/location-coach";
@@ -124,6 +131,7 @@ type RouteModules = {
   "root": typeof import("./src/root.tsx");
   "routes/home": typeof import("./src/routes/home.tsx");
   "routes/coaching": typeof import("./src/routes/coaching.tsx");
+  "routes/coach-sportif-geneve": typeof import("./src/routes/coach-sportif-geneve.tsx");
   "routes/location-coach": typeof import("./src/routes/location-coach.tsx");
   "routes/gym-lab": typeof import("./src/routes/gym-lab.tsx");
   "routes/studio": typeof import("./src/routes/studio.tsx");

@@ -10,6 +10,7 @@ type SitemapEntry = {
 const STATIC_PATHS = [
 	'/',
 	'/coaching',
+	'/coach-sportif-geneve',
 	'/location-coach',
 	'/gym-lab',
 	'/studio',

@@ -78,8 +78,8 @@ export default function CoachingPage() {
 					<div>
 						<h3>{tr('coaching à domicile', 'home coaching')}</h3>
 						<p>{tr(
-							'Vous préférez vous entraîner chez vous ? Je peux me déplacer à domicile, sur demande. Écrivez-moi pour en parler.',
-							'Prefer to train at home? I can come to you, on request. Message me to discuss it.',
+							'Vous préférez vous entraîner chez vous, à Genève ou dans la région ? Je peux me déplacer à domicile, sur demande. Écrivez-moi pour en parler.',
+							'Prefer to train at home, in Geneva or the region? I can come to you, on request. Message me to discuss it.',
 						)}</p>
 					</div>
 					<a className="button primary" href="https://wa.me/41767124806" target="_blank" rel="noreferrer">{tr('En parler sur WhatsApp', 'Discuss on WhatsApp')}</a>

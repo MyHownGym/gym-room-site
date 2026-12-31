@@ -6,6 +6,7 @@ export default [
 		: [route('services', 'routes/services.tsx'), route('access', 'routes/access.tsx')]),
 	index('routes/home.tsx'),
 	route('coaching', 'routes/coaching.tsx'),
+	route('coach-sportif-geneve', 'routes/coach-sportif-geneve.tsx'),
 	route('location-coach', 'routes/location-coach.tsx'),
 	route('gym-lab', 'routes/gym-lab.tsx'),
 	route('studio', 'routes/studio.tsx'),
