@@ -13,8 +13,8 @@ export function HomeCoach() {
 					<p className="eyebrow">{tr('ton coach', 'your coach')}</p>
 					<h2>{tr('titouan williams, fondateur et coach.', 'titouan williams, founder and coach.')}</h2>
 					<p>{tr(
-						'Ancien athlète de niveau suisse élite sur 400 m et 400 m haies, diplômé en sciences du sport (UNIL) et entraîneur B Swiss Athletics. Depuis dix ans, j’entraîne des sportifs de tous niveaux, du débutant à l’athlète de haut niveau.',
-						'Former Swiss elite-level athlete over 400 m and 400 m hurdles, Sport Science graduate (UNIL) and Swiss Athletics coach B. For ten years I have coached athletes of every level, from beginners to high-level competitors.',
+						'Ancien athlète de niveau suisse élite sur 400 m et 400 m haies, diplômé en sciences du sport (UNIL) et entraîneur B Swiss Athletics. Depuis dix ans, j’entraîne des sportifs de tous niveaux, du débutant à l’athlète de haut niveau. Au studio à Versoix, ou à domicile si besoin.',
+						'Former Swiss elite-level athlete over 400 m and 400 m hurdles, Sport Science graduate (UNIL) and Swiss Athletics coach B. For ten years I have coached athletes of every level, from beginners to high-level competitors. At the studio in Versoix, or at your home if needed.',
 					)}</p>
 					<CoachReferences />
 					<div className="buttons">

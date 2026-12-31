@@ -34,8 +34,8 @@ export default function CoachingPage() {
 				eyebrow="coaching"
 				title={tr('progresser, à votre rythme.', 'progress, at your pace.')}
 				intro={tr(
-					'En présentiel à Versoix ou à distance via l’application : un accompagnement adapté à votre emploi du temps et à vos objectifs.',
-					'In person in Versoix or remotely via the app: support adapted to your schedule and your goals.',
+					'En présentiel à Versoix, à domicile si besoin, ou à distance via l’application : un accompagnement adapté à votre emploi du temps et à vos objectifs.',
+					'In person in Versoix, at your home if needed, or remotely via the app: support adapted to your schedule and your goals.',
 				)}
 			/>
 
@@ -69,11 +69,21 @@ export default function CoachingPage() {
 					<p className="eyebrow">{tr('coaching présentiel', 'in-person coaching')}</p>
 					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('un entraînement guidé de a à z.', 'a guided workout from a to z.')}</span></h2>
 					<p>{tr(
-						'Une heure avec votre coach à Versoix, en individuel ou en duo. Approche naturelle du sport, résultats capables de durer dans le temps.',
-						'One hour with your coach in Versoix, one-to-one or as a duo. A natural approach to sport, with lasting results.',
+						'Une heure avec votre coach à Versoix, en individuel ou en duo. Approche naturelle du sport, résultats capables de durer dans le temps. Si besoin, je peux aussi me déplacer à domicile.',
+						'One hour with your coach in Versoix, one-to-one or as a duo. A natural approach to sport, with lasting results. If needed, I can also come to your home.',
 					)}</p>
 				</div>
 				<CoachingPricing />
+				<div className="home-visit">
+					<div>
+						<h3>{tr('coaching à domicile', 'home coaching')}</h3>
+						<p>{tr(
+							'Vous préférez vous entraîner chez vous ? Je peux me déplacer à domicile, sur demande. Écrivez-moi pour en parler.',
+							'Prefer to train at home? I can come to you, on request. Message me to discuss it.',
+						)}</p>
+					</div>
+					<a className="button primary" href="https://wa.me/41767124806" target="_blank" rel="noreferrer">{tr('En parler sur WhatsApp', 'Discuss on WhatsApp')}</a>
+				</div>
 			</section>
 			</Reveal>
 
