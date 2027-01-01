@@ -18,7 +18,7 @@ const FR: BlogPost[] = [
 		title: 'bonnes résolutions : comment tenir ta remise en forme',
 		excerpt:
 			'Janvier, c’est le mois des bonnes résolutions… et février celui des abandons. Cinq conseils simples pour te remettre en forme cette année et tenir sur la durée.',
-		image: '/images/studio-hex.webp',
+		image: '/images/studio-velo-selle.webp',
 		date: '2027-01-01',
 		dateLabel: '1er janvier 2027',
 		readTime: '4 min',
@@ -336,7 +336,7 @@ const EN: BlogPost[] = [
 		title: 'new year’s resolutions: how to stick to getting fit',
 		excerpt:
 			'January is the month of resolutions… and February the month of giving up. Five simple tips to get back in shape this year and keep it going.',
-		image: '/images/studio-hex.webp',
+		image: '/images/studio-velo-selle.webp',
 		date: '2027-01-01',
 		dateLabel: '1 January 2027',
 		readTime: '4 min',
