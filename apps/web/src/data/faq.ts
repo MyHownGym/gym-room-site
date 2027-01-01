@@ -6,7 +6,22 @@ const FR: FaqEntry[] = [
 	{
 		question: 'Quels services sont proposés chez Gym Room ?',
 		answer:
-			'Gym Room propose trois piliers : le Coaching (présentiel à Versoix ou programme en ligne via l’application Ekklo), la Location coach (studio privé à louer pour les coachs indépendants) et le Gym Lab (testing et mesures de performance).',
+			'Gym Room propose trois piliers. Le Coaching, avec quatre formules : remise en forme (coaching privé ou en duo au studio), préparation physique (sportifs, athlètes et clubs), athlétisme (sprint, 400 m, haies) et programme personnalisé en ligne dans l’application Ekklo. La Location coach : un studio privé à louer pour les coachs indépendants. Et le Gym Lab : des tests de force, de vitesse et de saut avec rapport PDF.',
+	},
+	{
+		question: 'Quels sont les tarifs ?',
+		answer:
+			'Coaching privé : CHF 129.– la séance d’1 h, dès CHF 99.– en pack. Duo : CHF 159.– la séance, dès CHF 129.– en pack. Programme en ligne : dès CHF 49.90 par mois. Gym Lab : packs testing dès CHF 249.–. Location coach : CHF 60.– la séance, dès CHF 30.– en pack.',
+	},
+	{
+		question: 'Le coach peut-il se déplacer à domicile ?',
+		answer:
+			'Oui, sur demande, à Genève et dans la région. Écris sur WhatsApp au 076 712 48 06 pour en parler.',
+	},
+	{
+		question: 'Travaillez-vous avec des clubs et des équipes ?',
+		answer:
+			'Oui : testings d’équipe au Gym Lab et préparation physique pour groupes, sur demande. Des tests ont notamment été réalisés pour l’US Terre Sainte (football).',
 	},
 	{
 		question: 'Comment réserver chez Gym Room ?',
@@ -103,7 +118,22 @@ const EN: FaqEntry[] = [
 	{
 		question: 'What services does Gym Room offer?',
 		answer:
-			'Gym Room has three pillars: Coaching (in person in Versoix or an online programme via the Ekklo app), Studio rental (a private studio to rent for independent coaches) and Gym Lab (testing and performance measurement).',
+			'Gym Room has three pillars. Coaching, with four options: get fit (private or duo coaching at the studio), strength & conditioning (athletes, sportspeople and clubs), athletics (sprint, 400 m, hurdles) and a personalised online programme in the Ekklo app. Studio rental: a private studio to rent for independent coaches. And the Gym Lab: strength, speed and jump tests with a PDF report.',
+	},
+	{
+		question: 'What are the prices?',
+		answer:
+			'Private coaching: CHF 129.– per 1-hour session, from CHF 99.– in a pack. Duo: CHF 159.– per session, from CHF 129.– in a pack. Online programme: from CHF 49.90 per month. Gym Lab: testing packs from CHF 249.–. Studio rental: CHF 60.– per session, from CHF 30.– in a pack.',
+	},
+	{
+		question: 'Can the coach come to my home?',
+		answer:
+			'Yes, on request, in Geneva and the surrounding area. Message 076 712 48 06 on WhatsApp to discuss it.',
+	},
+	{
+		question: 'Do you work with clubs and teams?',
+		answer:
+			'Yes: team testing at the Gym Lab and group strength & conditioning, on request. Tests have been run for US Terre Sainte (football), among others.',
 	},
 	{
 		question: 'How do I book at Gym Room?',
