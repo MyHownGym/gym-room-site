@@ -1,3 +1,6 @@
+import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-react';
 import type { Route } from './+types/studio';
 import { seo } from '@/lib/page-meta';
 import { useLang } from '@/lib/i18n';
@@ -37,6 +40,24 @@ export default function StudioPage() {
 			),
 		},
 	];
+	const [active, setActive] = useState<number | null>(null);
+	const count = zones.length;
+	const go = (step: number) => setActive(a => (a === null ? a : (a + step + count) % count));
+	useEffect(() => {
+		if (active === null) return;
+		const onKey = (e: KeyboardEvent) => {
+			if (e.key === 'Escape') setActive(null);
+			if (e.key === 'ArrowRight') go(1);
+			if (e.key === 'ArrowLeft') go(-1);
+		};
+		document.addEventListener('keydown', onKey);
+		document.body.style.overflow = 'hidden';
+		return () => {
+			document.removeEventListener('keydown', onKey);
+			document.body.style.overflow = '';
+		};
+	}, [active]);
+
 
 	return (
 		<main>
@@ -60,9 +81,12 @@ export default function StudioPage() {
 					)}</p>
 				</div>
 				<div className="zone-grid">
-					{zones.map(zone => (
+					{zones.map((zone, index) => (
 						<div className="zone-tile" key={zone.title}>
 							<img loading="lazy" src={zone.image} alt={zone.title} />
+							<button type="button" className="zone-zoom" onClick={() => setActive(index)} aria-label={tr(`Agrandir la photo : ${zone.title}`, `Enlarge photo: ${zone.title}`)}>
+								<span className="zone-zoom-icon" aria-hidden="true"><Maximize2 size={18} /></span>
+							</button>
 							<div className="zone-body">
 								<h3>{zone.title}</h3>
 								<p>{zone.text}</p>
@@ -70,6 +94,24 @@ export default function StudioPage() {
 						</div>
 					))}
 				</div>
+				{active !== null ? createPortal(
+					<div className="lightbox-overlay" role="dialog" aria-modal="true" aria-label={zones[active].title} onClick={() => setActive(null)}>
+						<button type="button" className="lightbox-close" onClick={() => setActive(null)} aria-label={tr('Fermer', 'Close')}>
+							<X size={28} />
+						</button>
+						<button type="button" className="lightbox-nav lightbox-prev" onClick={e => { e.stopPropagation(); go(-1); }} aria-label={tr('Photo précédente', 'Previous photo')}>
+							<ChevronLeft size={30} />
+						</button>
+						<figure className="lightbox-figure" onClick={e => e.stopPropagation()}>
+							<img src={zones[active].image} alt={zones[active].title} />
+							<figcaption>{zones[active].title} · {active + 1}/{count}</figcaption>
+						</figure>
+						<button type="button" className="lightbox-nav lightbox-next" onClick={e => { e.stopPropagation(); go(1); }} aria-label={tr('Photo suivante', 'Next photo')}>
+							<ChevronRight size={30} />
+						</button>
+					</div>,
+					document.body,
+				) : null}
 				<div className="note-band">
 					<p className="eyebrow">{tr('à noter', 'please note')}</p>
 					<ul>
