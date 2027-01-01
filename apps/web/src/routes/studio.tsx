@@ -10,7 +10,7 @@ import { Reveal } from '@/components/shared/reveal';
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
 		title: 'Studio — l’espace Gym Room à Versoix',
-		description: 'Découvre l’espace entièrement privatisable de Gym Room : vestiaire, zone cardio et salle de force, Avenue Choiseul 19a à Versoix.',
+		description: 'Découvre l’espace entièrement privatisable de Gym Room : vestiaire, zone cardio, salle de force et liste du matériel (rack, poulie, haltères, vélo, rameur, tapis), Avenue Choiseul 19a à Versoix.',
 		image: '/images/studio-hex.webp',
 	});
 }
@@ -38,6 +38,47 @@ export default function StudioPage() {
 				'20m² d’espace privatif avec du matériel de qualité pour les séances de musculation. Chaussures d’intérieur obligatoires.',
 				'20m² of private space with quality equipment for strength sessions. Indoor shoes required.',
 			),
+		},
+	];
+	const equipment = [
+		{
+			image: '/images/halteres-rack.webp',
+			title: tr('force', 'strength'),
+			items: [
+				tr('Rack de musculation avec station à poulie', 'Power rack with cable station'),
+				tr('Barres olympiques et disques', 'Olympic bars and plates'),
+				tr('Haltères réglables', 'Adjustable dumbbells'),
+				tr('Banc réglable', 'Adjustable bench'),
+				tr('Sol amortissant', 'Shock-absorbing flooring'),
+			],
+		},
+		{
+			image: '/images/studio-cardio.webp',
+			title: tr('cardio', 'cardio'),
+			items: [
+				tr('Vélo', 'Bike'),
+				tr('Rameur', 'Rower'),
+				tr('Tapis de course', 'Treadmill'),
+			],
+		},
+		{
+			image: '/images/poignee-logo.webp',
+			title: tr('petit matériel', 'small equipment'),
+			items: [
+				tr('Kettlebells', 'Kettlebells'),
+				tr('Petits haltères', 'Light dumbbells'),
+				tr('Élastiques', 'Resistance bands'),
+				tr('Accessoires de poulie', 'Cable attachments'),
+			],
+		},
+		{
+			image: '/images/gym-lab-plateformes.webp',
+			title: 'gym lab',
+			items: [
+				tr('k-power : capteur de vitesse', 'k-power: velocity sensor'),
+				tr('k-deltas : plateformes de force', 'k-deltas: force platforms'),
+				tr('k-pull : dynamomètre de traction', 'k-pull: pull dynamometer'),
+			],
 		},
 	];
 	const [active, setActive] = useState<number | null>(null);
@@ -119,6 +160,27 @@ export default function StudioPage() {
 						<li>{tr('Apporter un petit linge', 'Bring a small towel')}</li>
 						<li>{tr('Sur rendez-vous uniquement', 'By appointment only')}</li>
 					</ul>
+				</div>
+			</section>
+			</Reveal>
+			<Reveal direction="left">
+			<section className="rail page-section" id="materiel">
+				<div className="section-heading">
+					<p className="eyebrow">{tr('le matériel', 'the equipment')}</p>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('tout ce qu’il faut pour une séance complète.', 'everything you need for a complete session.')}</span></h2>
+				</div>
+				<div className="equipment-grid">
+					{equipment.map(group => (
+						<article className="equipment-card" key={group.title}>
+							<img loading="lazy" src={group.image} alt="" />
+							<div className="equipment-body">
+								<h3>{group.title}</h3>
+								<ul>
+									{group.items.map(item => <li key={item}>{item}</li>)}
+								</ul>
+							</div>
+						</article>
+					))}
 				</div>
 			</section>
 			</Reveal>
