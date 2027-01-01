@@ -10,20 +10,20 @@ export function Hero() {
 				<div className="hero-content">
 					<div className="tags">
 						<span>{tr('Versoix', 'Versoix')}</span>
-						<span>{tr('Studio privé', 'Private studio')}</span>
+						<span>{tr('Fitness privé', 'Private fitness')}</span>
 						<span>{tr('Coaching sur rendez-vous', 'Coaching by appointment')}</span>
 					</div>
 					<div className="hero-bottom">
 						<div className="hero-copy">
-							<p className="eyebrow">Gym Room</p>
+							<p className="eyebrow">{tr('Gym Room · fitness & coaching à Versoix', 'Gym Room · fitness & coaching in Versoix')}</p>
 							<h1 className="hero-title">
 								<span>{tr('petit espace.', 'small space.')}</span>
 								<span>{tr('grand impact.', 'big impact.')}</span>
 							</h1>
 							<p className="intro">
 								{tr(
-									'Gym Room est un studio privé à Versoix dédié au coaching, au testing et à la location de studio pour coachs. Réserve ton créneau et profite d’un cadre plus calme, plus précis et plus personnel.',
-									'Gym Room is a private studio in Versoix dedicated to coaching, testing and studio rental for coaches. Book your slot and enjoy a calmer, more precise and more personal setting.',
+									'Gym Room est un studio de fitness privé à Versoix, dédié au coaching, au testing et à la location de studio pour coachs. Réserve ton créneau et profite d’un cadre plus calme, plus précis et plus personnel.',
+									'Gym Room is a private fitness studio in Versoix dedicated to coaching, testing and studio rental for coaches. Book your slot and enjoy a calmer, more precise and more personal setting.',
 								)}
 							</p>
 							<div className="buttons">
