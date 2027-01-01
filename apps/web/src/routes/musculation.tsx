@@ -24,15 +24,15 @@ const FAQ_EN = [
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Coaching musculation à Versoix & Genève — coach privé | Gym Room',
-		description: 'Coaching musculation en studio privé à Versoix, près de Genève : technique, force, prise de muscle, perte de poids et retour de blessure. Séances d’1 h seul·e ou en duo avec un coach diplômé.',
+		title: 'Remise en forme à Versoix & Genève — coaching privé, musculation | Gym Room',
+		description: 'Remise en forme et coaching musculation en studio privé à Versoix, près de Genève : technique, force, prise de muscle, perte de poids et retour de blessure. Séances d’1 h seul·e ou en duo avec un coach diplômé.',
 		image: 'https://www.gym-room.ch/images/studio-hex.webp',
 		jsonLd: [
 			{
 				'@context': 'https://schema.org',
 				'@type': 'Service',
-				name: 'Coaching musculation à Versoix',
-				serviceType: 'Coaching musculation privé',
+				name: 'Remise en forme et musculation à Versoix',
+				serviceType: 'Coaching de remise en forme privé',
 				provider: { '@id': 'https://www.gym-room.ch/#gym-room' },
 				areaServed: AREAS.map(name => ({ '@type': 'City', name })),
 				offers: { '@type': 'Offer', price: '99', priceCurrency: 'CHF', description: 'Séance de coaching d’1 h, dès CHF 99.– en pack' },
@@ -82,11 +82,11 @@ export default function MusculationPage() {
 	return (
 		<main>
 			<PageHero
-				eyebrow={tr('musculation · versoix & genève', 'strength training · versoix & geneva')}
-				title={tr('coaching musculation à versoix.', 'strength coaching in versoix.')}
+				eyebrow={tr('remise en forme · versoix & genève', 'get fit · versoix & geneva')}
+				title={tr('remise en forme à versoix.', 'get fit in versoix.')}
 				intro={tr(
-					'Une heure avec ton coach dans un studio privé et entièrement équipé : technique, force, prise de muscle ou perte de poids, avec un programme construit pour toi.',
-					'One hour with your coach in a private, fully equipped studio: technique, strength, muscle gain or weight loss, with a programme built for you.',
+					'Reprendre le sport, perdre du poids, te muscler ou retrouver la forme : une heure avec ton coach dans un studio privé et entièrement équipé, avec un programme construit pour toi.',
+					'Getting back into sport, losing weight, building muscle or getting fit: one hour with your coach in a private, fully equipped studio, with a programme built for you.',
 				)}
 				image="/images/studio-hex.webp"
 			/>
@@ -119,7 +119,7 @@ export default function MusculationPage() {
 			<section className="rail page-section founder-section">
 				<div className="founder-top">
 					<div className="founder-image">
-						<img loading="lazy" src="/images/titouan-williams.webp" alt={tr('Titouan Williams, coach musculation à Versoix', 'Titouan Williams, strength coach in Versoix')} />
+						<img loading="lazy" src="/images/titouan-williams.webp" alt={tr('Titouan Williams, coach remise en forme à Versoix', 'Titouan Williams, fitness coach in Versoix')} />
 					</div>
 					<div className="founder-body">
 						<p className="eyebrow">{tr('ton coach', 'your coach')}</p>

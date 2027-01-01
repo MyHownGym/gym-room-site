@@ -13,7 +13,7 @@ export default {
 		'/coach-sportif-geneve',
 		'/coach-athletisme-versoix',
 		'/preparation-physique',
-		'/musculation',
+		'/remise-en-forme',
 		'/programme',
 		'/location-coach',
 		'/gym-lab',

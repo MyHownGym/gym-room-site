@@ -8,8 +8,8 @@ import { Reveal } from '@/components/shared/reveal';
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Coaching à Versoix — musculation, préparation physique, programme & athlétisme | Gym Room',
-		description: 'Coaching sportif à Versoix, près de Genève : musculation en studio privé, préparation physique pour sportifs et clubs, programme personnalisé en ligne et coaching d’athlétisme, avec un coach diplômé universitaire.',
+		title: 'Coaching à Versoix — remise en forme, préparation physique, programme & athlétisme | Gym Room',
+		description: 'Coaching sportif à Versoix, près de Genève : remise en forme et musculation en studio privé, préparation physique pour sportifs et clubs, programme personnalisé en ligne et coaching d’athlétisme, avec un coach diplômé universitaire.',
 		image: 'https://www.gym-room.ch/images/coaching-founder.jpg',
 	});
 }
@@ -18,12 +18,12 @@ export default function CoachingPage() {
 	const { tr } = useLang();
 	const hub = [
 		{
-			id: 'coaching-presentiel',
-			href: '/musculation',
+			id: 'remise-en-forme',
+			href: '/remise-en-forme',
 			image: '/images/studio-hex.webp',
 			tag: tr('au studio · 1 h', 'at the studio · 1 h'),
-			title: tr('musculation', 'strength training'),
-			text: tr('Coaching privé ou en duo au studio à Versoix : technique, force, muscle, perte de poids ou retour de blessure. Dès CHF 99.– la séance.', 'Private or duo coaching at the Versoix studio: technique, strength, muscle, weight loss or return from injury. From CHF 99.– per session.'),
+			title: tr('remise en forme', 'get fit'),
+			text: tr('Coaching privé ou en duo au studio à Versoix : musculation, perte de poids, forme et retour de blessure. Dès CHF 99.– la séance.', 'Private or duo coaching at the Versoix studio: technique, strength, muscle, weight loss or return from injury. From CHF 99.– per session.'),
 		},
 		{
 			id: 'programme',
