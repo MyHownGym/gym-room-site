@@ -149,31 +149,35 @@ export default function ProgrammePage() {
 					<p className="eyebrow">{tr('tarif', 'price')}</p>
 					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('simple et sans engagement long.', 'simple, with no long commitment.')}</span></h2>
 				</div>
-				<div className="programme-section programme-3col">
-					<div className="programme-image">
+				<div className="prog-offer">
+					<div className="prog-offer-image">
 						<img loading="lazy" src="/images/app-ekklo.webp" alt={tr('Téléphone affichant un programme d’entraînement dans l’app Ekklo', 'Phone showing a training programme in the Ekklo app')} />
 					</div>
-					<div className="programme-body">
-						<p className="eyebrow">{tr('le principe', 'the idea')}</p>
-						<h3 className="programme-title"><span>{tr('ton plan, dans ta poche.', 'your plan, in your pocket.')}</span></h3>
-						<p>{tr(
-							'Le questionnaire pose le cadre. Ekklo livre ensuite chaque séance : photos, vidéos, repos et charges. Tu t’entraînes où tu veux, et j’ajuste à partir de ce que tu as réellement fait.',
-							'The questionnaire sets the frame. Ekklo then delivers each session: photos, videos, rest and loads. You train wherever you like, and I adjust from what you actually completed.',
-						)}</p>
-					</div>
-					<div className="programme-price">
-						<div className="programme-price-top">
-							<span className="eyebrow">{tr('À partir de', 'From')}</span>
-							<div className="pricing-price"><span className="amount">49.90</span><span className="unit">CHF /{tr('mois', 'month')}</span></div>
-							<small>{tr('1 jour d’entraînement inclus, +CHF 10 par jour supplémentaire', '1 training day included, +CHF 10 per extra day')}</small>
+					<div className="prog-offer-main">
+						<div className="prog-offer-intro">
+							<p className="eyebrow">{tr('le principe', 'the idea')}</p>
+							<h3 className="programme-title"><span>{tr('ton plan, dans ta poche.', 'your plan, in your pocket.')}</span></h3>
+							<p>{tr(
+								'Le questionnaire pose le cadre. Ekklo livre ensuite chaque séance : photos, vidéos, repos et charges. Tu t’entraînes où tu veux, et j’ajuste à partir de ce que tu as réellement fait.',
+								'The questionnaire sets the frame. Ekklo then delivers each session: photos, videos, rest and loads. You train wherever you like, and I adjust from what you actually completed.',
+							)}</p>
 						</div>
-						<p className="programme-includes-title">{tr('Inclus dans le programme', 'Included in the programme')}</p>
-						<ul className="check-list">
-							{includes.map(item => <li key={item}>{item}</li>)}
-						</ul>
-						<div className="buttons">
-							<button type="button" className="button primary" onClick={app.trigger}>Get the app</button>
-							<a className="button glass" href="/contact">{tr('Contact', 'Contact')}</a>
+						<div className="prog-offer-price">
+							<div className="prog-offer-price-head">
+								<div>
+									<span className="eyebrow">{tr('À partir de', 'From')}</span>
+									<div className="pricing-price"><span className="amount">49.90</span><span className="unit">CHF /{tr('mois', 'month')}</span></div>
+									<small>{tr('1 jour d’entraînement inclus, +CHF 10 par jour supplémentaire', '1 training day included, +CHF 10 per extra day')}</small>
+								</div>
+								<div className="buttons">
+									<button type="button" className="button primary" onClick={app.trigger}>Get the app</button>
+									<a className="button glass" href="/contact">{tr('Contact', 'Contact')}</a>
+								</div>
+							</div>
+							<p className="programme-includes-title">{tr('Inclus dans le programme', 'Included in the programme')}</p>
+							<ul className="check-list">
+								{includes.map(item => <li key={item}>{item}</li>)}
+							</ul>
 						</div>
 					</div>
 				</div>

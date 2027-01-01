@@ -71,15 +71,6 @@ export default function StudioPage() {
 				tr('Accessoires de poulie', 'Cable attachments'),
 			],
 		},
-		{
-			image: '/images/gym-lab-plateformes.webp',
-			title: 'gym lab',
-			items: [
-				tr('k-power : capteur de vitesse', 'k-power: velocity sensor'),
-				tr('k-deltas : plateformes de force', 'k-deltas: force platforms'),
-				tr('k-pull : dynamomètre de traction', 'k-pull: pull dynamometer'),
-			],
-		},
 	];
 	const [active, setActive] = useState<number | null>(null);
 	const count = zones.length;
