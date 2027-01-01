@@ -58,6 +58,7 @@ export default function BlogPostPage({ loaderData }: Route.ComponentProps) {
 		<main>
 			<Reveal direction="left">
 			<article className="rail page-section article">
+				<a className="article-top-back" href="/blog">← {tr('Tous les articles', 'All articles')}</a>
 				<p className="eyebrow">{tr('article', 'article')}</p>
 				<h1>{post.title}</h1>
 				<p className="article-excerpt">{post.excerpt}</p>
@@ -72,7 +73,7 @@ export default function BlogPostPage({ loaderData }: Route.ComponentProps) {
 					))}
 				</div>
 				<div className="article-back">
-					<a className="button glass" href="/blog">← {tr('Retour au blog', 'Back to blog')}</a>
+					<a className="button glass" href="/blog">← {tr('Retour aux articles', 'Back to articles')}</a>
 				</div>
 			</article>
 			</Reveal>
