@@ -668,3 +668,5 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 
 .athletics-lab{margin-top:0;background:linear-gradient(120deg,#fff6f0,#fff1e8);border-color:#e24b0024}.athletics-lab h3{color:#c2410c}.athletics-lab .button.primary{background:#e24b00}.athletics-lab .button.primary:hover{background:#c2410c}
 .device-list.device-list-4{grid-template-columns:repeat(4,minmax(0,1fr))}@media (max-width:1100px){.device-list.device-list-4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.device-list.device-list-4{grid-template-columns:1fr}}
+.hero-image[src*="sprint-titouan"]{object-position:right center}
+.device-row img[src*="sprint-titouan"]{object-position:center 30%}

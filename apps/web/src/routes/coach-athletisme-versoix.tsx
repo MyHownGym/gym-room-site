@@ -50,7 +50,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
 		title: 'Coach d’athlétisme à Versoix & Genève — sprint, 400 m, préparation | Gym Room',
 		description: 'Coaching d’athlétisme individuel à Versoix, près de Genève : sprint, 400 m, haies, vitesse, force et préparation physique, avec testing au Gym Lab. Par un ancien athlète élite suisse, entraîneur B Swiss Athletics.',
-		image: 'https://www.gym-room.ch/images/titouan-williams.webp',
+		image: 'https://www.gym-room.ch/images/sprint-titouan.webp',
 		jsonLd: [
 			{
 				'@context': 'https://schema.org',
@@ -79,7 +79,7 @@ export default function CoachAthletismePage() {
 	const faq = lang === 'en' ? FAQ_EN : FAQ_FR;
 	const pillars = [
 		{
-			image: '/images/gym-lab-sprint.webp',
+			image: '/images/sprint-titouan-carre.webp',
 			tag: tr('course', 'running'),
 			title: tr('technique de course', 'running technique'),
 			text: tr('Posture, appuis, départs, passage de haies : les détails qui font gagner des dixièmes, travaillés en séance individuelle.', 'Posture, foot strike, starts, hurdle clearance: the details that win tenths, worked on one-to-one.'),
@@ -112,7 +112,7 @@ export default function CoachAthletismePage() {
 					'Sprint, 400 m, haies ou demi-fond : un coaching individuel pour progresser plus vite, en complément de ton club. Par un ancien athlète de niveau suisse élite, qui entraîne à Versoix depuis dix ans.',
 					'Sprint, 400 m, hurdles or middle distance: individual coaching to progress faster, alongside your club. By a former Swiss elite-level athlete who has coached in Versoix for ten years.',
 				)}
-				image="/images/gym-lab-sprint.webp"
+				image="/images/sprint-titouan.webp"
 			/>
 
 			<Reveal direction="left">
