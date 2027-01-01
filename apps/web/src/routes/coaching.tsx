@@ -4,28 +4,43 @@ import { useLang } from '@/lib/i18n';
 import { PageHero } from '@/components/shared/page-hero';
 import { FounderBoxes } from '@/components/services/founder-boxes';
 import { CoachReferences } from '@/components/shared/coach-references';
-import { CoachingPricing } from '@/components/services/coaching-pricing';
 import { Reveal } from '@/components/shared/reveal';
-import { StoresDialog, useGetTheApp } from '@/components/get-the-app';
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Coaching — coaching privé & programme | Gym Room',
-		description: 'Coaching présentiel à Versoix et programme online personnalisé via Ekklo. Progresser, à votre rythme, avec un coach diplômé universitaire.',
+		title: 'Coaching à Versoix — musculation, programme en ligne & athlétisme | Gym Room',
+		description: 'Coaching sportif à Versoix, près de Genève : musculation en studio privé, programme personnalisé en ligne et coaching d’athlétisme, avec un coach diplômé universitaire.',
 		image: 'https://www.gym-room.ch/images/coaching-founder.jpg',
 	});
 }
 
 export default function CoachingPage() {
 	const { tr } = useLang();
-	const app = useGetTheApp();
-	const programmeIncludes = [
-		tr('Photos et vidéos de chaque exercice', 'Photos and videos of each exercise'),
-		tr('Temps de repos et charges détaillés', 'Detailed rest times and loads'),
-		tr('Suivi des exercices effectués directement dans l’app', 'Track completed exercises directly in the app'),
-		tr('Données transmises au coach pour ajustements', 'Data sent to the coach for adjustments'),
-		tr('Compatible iOS et Android', 'iOS and Android compatible'),
-		tr('Adaptable maison, Gym Room ou autre salle', 'Adaptable at home, Gym Room or another gym'),
+	const hub = [
+		{
+			id: 'coaching-presentiel',
+			href: '/musculation',
+			image: '/images/studio-hex.webp',
+			tag: tr('au studio · 1 h', 'at the studio · 1 h'),
+			title: tr('musculation', 'strength training'),
+			text: tr('Coaching privé ou en duo au studio à Versoix : technique, force, muscle, perte de poids ou retour de blessure. Dès CHF 99.– la séance.', 'Private or duo coaching at the Versoix studio: technique, strength, muscle, weight loss or return from injury. From CHF 99.– per session.'),
+		},
+		{
+			id: 'programme',
+			href: '/programme',
+			image: '/images/app-ekklo.webp',
+			tag: tr('en ligne · app ekklo', 'online · ekklo app'),
+			title: tr('programme', 'programme'),
+			text: tr('Un programme 100 % personnalisé dans l’app, pour t’entraîner en autonomie à la maison ou en salle. Dès CHF 49.90 par mois.', 'A 100% personalised programme in the app, to train on your own at home or in the gym. From CHF 49.90 per month.'),
+		},
+		{
+			id: 'athletisme',
+			href: '/coach-athletisme-versoix',
+			image: '/images/sprint-titouan-carre.webp',
+			tag: tr('sprint · 400 m · préparation', 'sprint · 400 m · conditioning'),
+			title: tr('athlétisme', 'athletics'),
+			text: tr('Coaching individuel pour athlètes, en complément du club : technique de course, vitesse, force et testing au Gym Lab.', 'Individual coaching for athletes, alongside the club: running technique, speed, strength and Gym Lab testing.'),
+		},
 	];
 
 	return (
@@ -38,6 +53,28 @@ export default function CoachingPage() {
 					'In person in Versoix, at your home if needed, or remotely via the app: support adapted to your schedule and your goals.',
 				)}
 			/>
+
+			<Reveal direction="up">
+			<section className="rail page-section coaching-hub">
+				<div className="section-heading">
+					<p className="eyebrow">{tr('choisis ton coaching', 'choose your coaching')}</p>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('trois façons de progresser.', 'three ways to progress.')}</span></h2>
+				</div>
+				<div className="device-list">
+					{hub.map(item => (
+						<a className="device-row hub-card" href={item.href} key={item.href} id={item.id}>
+							<img loading="lazy" src={item.image} alt="" />
+							<div className="device-body">
+								<h3>{item.title}</h3>
+								<p><span>{item.tag}</span>{item.text}</p>
+								<span className="hub-more">{tr('Découvrir', 'Discover')} →</span>
+							</div>
+						</a>
+					))}
+				</div>
+			</section>
+			</Reveal>
+
 
 			<Reveal direction="left">
 			<section className="rail page-section founder-section" id="coaching">
@@ -64,16 +101,7 @@ export default function CoachingPage() {
 			</Reveal>
 
 			<Reveal direction="right">
-			<section className="rail page-section" id="coaching-presentiel">
-				<div className="section-heading">
-					<p className="eyebrow">{tr('coaching présentiel', 'in-person coaching')}</p>
-					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('un entraînement guidé de a à z.', 'a guided workout from a to z.')}</span></h2>
-					<p>{tr(
-						'Une heure avec votre coach à Versoix, en individuel ou en duo. Approche naturelle du sport, résultats capables de durer dans le temps. Si besoin, je peux aussi me déplacer à domicile.',
-						'One hour with your coach in Versoix, one-to-one or as a duo. A natural approach to sport, with lasting results. If needed, I can also come to your home.',
-					)}</p>
-				</div>
-				<CoachingPricing />
+			<section className="rail page-section">
 				<div className="home-visit">
 					<div>
 						<h3>{tr('coaching à domicile', 'home coaching')}</h3>
@@ -84,48 +112,6 @@ export default function CoachingPage() {
 					</div>
 					<a className="button primary" href="https://wa.me/41767124806" target="_blank" rel="noreferrer">{tr('En parler sur WhatsApp', 'Discuss on WhatsApp')}</a>
 				</div>
-			</section>
-			</Reveal>
-
-			<Reveal direction="left">
-			<section className="rail page-section" id="programme">
-				<div className="section-heading">
-					<p className="eyebrow">{tr('programme (coaching online)', 'programme (online coaching)')}</p>
-					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('un programme 100% personnalisé', 'a 100% personalised programme')}</span></h2>
-					<p>{tr(
-						'Un programme créé après un questionnaire préalable, livré via l’application Ekklo et adapté à votre emploi du temps, votre équipement et vos objectifs.',
-						'A programme created after a preliminary questionnaire, delivered via the Ekklo app and adapted to your schedule, equipment and goals.',
-					)}</p>
-				</div>
-				<div className="programme-section programme-3col">
-				<div className="programme-image">
-					<img loading="lazy" src="/images/app-ekklo.webp" alt={tr('Téléphone tenu en main affichant le programme d’entraînement personnalisé dans Ekklo', 'Hand holding a phone showing the personalised workout programme in Ekklo')} />
-				</div>
-				<div className="programme-body">
-					<p className="eyebrow">{tr('le principe', 'the idea')}</p>
-					<h3 className="programme-title"><span>{tr('votre plan, dans votre poche.', 'your plan, in your pocket.')}</span></h3>
-					<p>{tr(
-						'Le questionnaire pose le cadre. Ekklo livre ensuite chaque séance : photos, vidéos, repos et charges. Vous vous entraînez à la maison, à Gym Room ou dans une autre salle, et le coach ajuste à partir de ce que vous avez réellement fait.',
-						'The questionnaire sets the frame. Ekklo then delivers each session: photos, videos, rest and loads. You train at home, at Gym Room or in another gym, and the coach adjusts from what you actually completed.',
-					)}</p>
-				</div>
-				<div className="programme-price">
-					<div className="programme-price-top">
-						<span className="eyebrow">{tr('À partir de', 'From')}</span>
-						<div className="pricing-price"><span className="amount">49.90</span><span className="unit">CHF /{tr('mois', 'month')}</span></div>
-						<small>{tr('1 jour d’entraînement inclus, +CHF 10 par jour supplémentaire', '1 training day included, +CHF 10 per extra day')}</small>
-					</div>
-					<p className="programme-includes-title">{tr('Inclus dans le programme', 'Included in the programme')}</p>
-					<ul className="check-list">
-						{programmeIncludes.map(item => <li key={item}>{item}</li>)}
-					</ul>
-					<div className="buttons">
-						<button type="button" className="button primary" onClick={app.trigger}>Get the app</button>
-						<a className="button glass" href="/contact">{tr('Contact', 'Contact')}</a>
-					</div>
-				</div>
-				</div>
-			<StoresDialog open={app.open} setOpen={app.setOpen} />
 			</section>
 			</Reveal>
 
