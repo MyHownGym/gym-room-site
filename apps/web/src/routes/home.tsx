@@ -20,8 +20,8 @@ const SERVICES: [string, string][] = [
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Fitness à Versoix — studio privé, coaching & testing | Gym Room',
-		description: 'Fitness à Versoix, sans foule ni abonnement : studio privé avec coach, remise en forme, musculation, testing Gym Lab et location pour coachs. Sur rendez-vous, entre Genève et Nyon.',
+		title: 'Fitness & coach sportif à Versoix — studio privé | Gym Room',
+		description: 'Fitness et coach sportif à Versoix, sans foule ni abonnement, noté 5/5 sur Google : studio privé avec coach, remise en forme, musculation, testing Gym Lab et location pour coachs. Sur rendez-vous, entre Genève et Nyon.',
 		image: 'https://www.gym-room.ch/images/home-hero-main.jpg',
 		jsonLd: [
 			{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Gym Room', url: 'https://www.gym-room.ch/' },

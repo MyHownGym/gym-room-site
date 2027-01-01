@@ -1,3 +1,4 @@
+import { GOOGLE_MAPS_URL } from '@/lib/google-business';
 import { useLang } from '@/lib/i18n';
 
 export function Hero() {
@@ -8,6 +9,11 @@ export function Hero() {
 				<img className="hero-image" src="/images/studio-hex.webp" alt="Gym Room studio privé à Versoix" />
 				<div className="hero-shade" />
 				<div className="hero-content">
+					<a className="hero-rating" href={GOOGLE_MAPS_URL} target="_blank" rel="noreferrer" aria-label={tr('Note Google : 5 sur 5, 6 avis', 'Google rating: 5 out of 5, 6 reviews')}>
+						<span className="hero-rating-stars" aria-hidden="true">★★★★★</span>
+						<strong>5,0/5</strong>
+						<span>{tr('6 avis Google', '6 Google reviews')}</span>
+					</a>
 					<div className="tags">
 						<span>{tr('Versoix', 'Versoix')}</span>
 						<span>{tr('Fitness privé', 'Private fitness')}</span>

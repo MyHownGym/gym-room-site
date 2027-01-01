@@ -706,3 +706,10 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 .lab-motto-text{font-family:'Sackers Gothic Std',sans-serif;font-weight:500}
 .lab-motto-box span.lab-motto-text{font-family:'Sackers Gothic Std',sans-serif;font-weight:500;letter-spacing:.14em}
 .equipment-card img{aspect-ratio:1/1}
+
+.hero-rating{position:absolute;top:28px;right:28px;z-index:3;display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:#ffffffeb;color:#153843;text-decoration:none;font-size:14px;font-weight:600;box-shadow:0 10px 30px #0000002e;backdrop-filter:blur(8px);transition:transform .2s}
+.hero-rating:hover{transform:translateY(-2px)}
+.hero-rating-stars{color:#f5b301;font-size:17px;letter-spacing:2px}
+.hero-rating strong{font-size:16px;font-weight:800;color:#005caa}
+@media(max-width:640px){.hero-rating{top:16px;right:16px;padding:8px 14px;font-size:12px;gap:8px}.hero-rating-stars{font-size:14px}.hero-rating strong{font-size:14px}}
+@media(max-width:640px){.hero-rating{position:static;align-self:flex-start;margin-bottom:12px}}

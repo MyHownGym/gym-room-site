@@ -9,6 +9,14 @@ export type Review = {
 /** Real Google reviews that include written feedback. No invented scores. */
 export const reviews: Review[] = [
 	{
+		name: 'Théo Mex',
+		when: { fr: 'Janvier 2027', en: 'January 2027' },
+		text: {
+			fr: 'Génial, super équipement, bonne manière d’entraînement. Excellent prix.',
+			en: 'Great, excellent equipment, a good way of training. Excellent value.',
+		},
+	},
+	{
 		name: 'Anoosh Ghavami',
 		when: { fr: 'Il y a 3 mois', en: '3 months ago' },
 		text: {
