@@ -14,6 +14,199 @@ export type BlogPost = {
 
 const FR: BlogPost[] = [
 	{
+		slug: 'histoire-de-gym-room',
+		title: 'l’histoire de gym room',
+		excerpt:
+			'Comment est né Gym Room, le studio de coaching privé de Versoix : l’envie d’un lieu calme, bien équipé et rien que pour l’entraînement, à quinze minutes de Genève.',
+		image: '/images/studio-hex.webp',
+		date: '2027-01-01',
+		dateLabel: '1er janvier 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'le point de départ',
+				paragraphs: [
+					'Pendant des années, j’ai coaché dans des salles de fitness et sur les pistes d’athlétisme. J’y ai appris énormément, mais une chose revenait souvent : il est difficile de bien coacher quelqu’un au milieu du bruit, de la foule et de l’attente aux machines.',
+					'Je voulais un endroit où chaque séance se déroule dans le calme, avec tout le matériel à portée de main, et où la personne coachée se sent à l’aise dès la porte franchie.',
+				],
+			},
+			{
+				heading: 'petit espace, grand impact',
+				paragraphs: [
+					'En juillet 2025, j’ai ouvert Gym Room à l’avenue Choiseul 19a, à Versoix. Le studio est volontairement compact : une salle de force d’environ 20 m², un espace cardio et un vestiaire avec douche.',
+					'Notre devise, « petit espace, grand impact », résume l’idée : pas besoin de mille machines pour progresser, mais d’un matériel de qualité, d’un plan clair et d’un coach présent à chaque répétition.',
+				],
+			},
+			{
+				heading: 'un studio, trois usages',
+				paragraphs: [
+					'Gym Room accueille d’abord mes séances de coaching privé et en duo, pour la remise en forme, la musculation, la préparation physique et l’athlétisme.',
+					'Le studio se loue aussi à d’autres coachs indépendants, qui peuvent y entraîner leurs propres clients sans payer de loyer mensuel. Enfin, le Gym Lab permet de mesurer la force, la vitesse et la détente avec des outils de précision.',
+				],
+			},
+			{
+				heading: 'et maintenant',
+				paragraphs: [
+					'L’objectif reste le même qu’au premier jour : offrir à Versoix et à la région genevoise un lieu où l’on vient pour s’entraîner sérieusement, dans une ambiance simple et bienveillante.',
+					'Si tu veux découvrir le studio, réserve une séance en ligne ou écris-moi sur WhatsApp.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'mon-parcours-du-400m-haies-au-coaching',
+		title: 'mon parcours : du 400 m haies au coaching',
+		excerpt:
+			'Athlète de niveau suisse élite sur 400 m et 400 m haies, puis entraîneur pendant dix ans à Versoix : le parcours qui m’a mené à ouvrir Gym Room.',
+		image: '/images/sprint-titouan-carre.webp',
+		coverImage: '/images/sprint-titouan.webp',
+		date: '2027-01-01',
+		dateLabel: '1er janvier 2027',
+		readTime: '5 min',
+		sections: [
+			{
+				heading: 'l’athlétisme avant tout',
+				paragraphs: [
+					'Tout commence sur la piste. J’ai couru le 400 m et le 400 m haies jusqu’au niveau suisse élite, deux des épreuves les plus exigeantes de l’athlétisme : il faut de la vitesse, de la force, de l’endurance et beaucoup de tête.',
+					'Cette discipline m’a appris la rigueur de l’entraînement, l’importance de la récupération et la valeur d’un plan bien construit. Tout ce que j’applique aujourd’hui avec mes clients.',
+				],
+			},
+			{
+				heading: 'de l’autre côté de la barrière',
+				paragraphs: [
+					'En parallèle de ma carrière, j’ai commencé à entraîner des jeunes qui partageaient la même passion. J’ai été moniteur J+S au Versoix Athlétisme pendant près de dix ans.',
+					'J’ai ensuite été coach d’athlétisme et préparateur physique à l’École internationale de Genève, et j’ai réalisé des tests physiques pour le club de football de l’US Terre Sainte.',
+				],
+			},
+			{
+				heading: 'la science derrière l’entraînement',
+				paragraphs: [
+					'Pour comprendre ce que je faisais sur le terrain, je me suis formé en sciences du sport à l’Université de Lausanne (Bachelor) et auprès de Swiss Athletics, où j’ai obtenu le diplôme d’entraîneur B.',
+					'Cette double culture, terrain et université, guide ma façon de coacher : des méthodes éprouvées, des mesures objectives et des séances adaptées à chaque personne.',
+				],
+			},
+			{
+				heading: 'gym room, l’aboutissement',
+				paragraphs: [
+					'En 2025, j’ai ouvert mon propre studio à Versoix. Aujourd’hui, j’y accompagne aussi bien des personnes qui reprennent le sport que des athlètes, comme le marathonien suisse Jasper McDowell.',
+					'Mon objectif : que chacun, quel que soit son niveau, profite du même sérieux que celui d’un athlète de haut niveau.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'musculation-et-athletisme',
+		title: 'pourquoi la musculation rend plus rapide',
+		excerpt:
+			'Beaucoup d’athlètes craignent que la musculation les alourdisse. Bien menée, elle fait au contraire partie des meilleurs moyens de courir plus vite et de se blesser moins.',
+		image: '/images/gym-lab-sprint.webp',
+		date: '2027-01-01',
+		dateLabel: '1er janvier 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'courir, c’est appliquer de la force',
+				paragraphs: [
+					'À chaque foulée, le pied ne reste au sol qu’une fraction de seconde. Plus tu es capable d’appliquer de force dans ce court laps de temps, plus tu te propulses loin et vite.',
+					'La musculation développe justement cette capacité : des muscles plus forts et un système nerveux plus efficace pour les recruter rapidement.',
+				],
+			},
+			{
+				heading: 'force, puis puissance',
+				paragraphs: [
+					'On construit d’abord une base de force avec des mouvements comme le squat, le soulevé de terre ou les fentes. On la transforme ensuite en puissance avec des exercices plus rapides : sauts, lancers, sprints courts.',
+					'L’idée n’est pas de prendre du volume, mais de devenir plus fort par rapport à son poids de corps.',
+				],
+			},
+			{
+				heading: 'moins de blessures',
+				paragraphs: [
+					'Des ischio-jambiers, des mollets et un tronc solides encaissent mieux les chocs répétés de la course. Un renforcement ciblé fait partie des meilleures assurances contre les blessures courantes chez les coureurs.',
+				],
+			},
+			{
+				heading: 'mesurer pour progresser',
+				paragraphs: [
+					'Au Gym Lab, on mesure les sprints sur 10, 20 et 30 m, la hauteur de saut et la force. Ces repères montrent si la préparation porte ses fruits et où concentrer l’effort.',
+					'Que tu sois sprinteur, coureur de fond ou joueur de foot, un travail de force bien dosé, en complément de ton club, t’aidera à aller plus vite.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'preparation-physique-c-est-quoi',
+		title: 'la préparation physique, c’est quoi ?',
+		excerpt:
+			'Force, vitesse, endurance, mobilité : la préparation physique développe les qualités dont ton sport a besoin. Explications, et pour qui elle est utile.',
+		image: '/images/halteres-rack.webp',
+		date: '2027-01-01',
+		dateLabel: '1er janvier 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'une définition simple',
+				paragraphs: [
+					'La préparation physique regroupe tout ce qui rend le corps plus apte à pratiquer un sport : la force, la vitesse, la puissance, l’endurance, la mobilité et la résistance aux blessures.',
+					'Elle ne remplace pas l’entraînement technique de ton sport. Elle le complète, pour que tu puisses t’entraîner plus, mieux et plus longtemps.',
+				],
+			},
+			{
+				heading: 'pour qui ?',
+				paragraphs: [
+					'Pour les athlètes et les joueurs de club qui veulent passer un cap, évidemment. Mais aussi pour les sportifs loisir qui préparent un objectif : une course, une saison de ski, un tournoi.',
+					'Et pour les jeunes, une préparation physique encadrée et adaptée à l’âge pose des bases solides pour la suite.',
+				],
+			},
+			{
+				heading: 'comment ça se passe',
+				paragraphs: [
+					'Tout commence par un bilan : ton sport, ton calendrier, tes antécédents de blessure et, si besoin, des tests au Gym Lab. On construit ensuite un plan par cycles, qui monte en intensité avant les échéances importantes.',
+					'Les séances mélangent renforcement, travail de vitesse et de pliométrie, gainage et mobilité, selon les besoins de ton sport.',
+				],
+			},
+			{
+				heading: 'et pour les clubs',
+				paragraphs: [
+					'Un club peut faire tester toute une équipe en début de saison, pour repérer les points faibles et les asymétries, puis refaire les tests pour suivre la progression.',
+					'Pour en parler, écris-moi sur WhatsApp ou découvre la page Préparation physique.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'pourquoi-faire-un-testing-sportif',
+		title: 'pourquoi faire un testing sportif ?',
+		excerpt:
+			'Sprint, saut, force : mesurer ses qualités physiques permet de s’entraîner sur ce qui compte vraiment. Ce qu’on teste au Gym Lab, et ce que ça t’apporte.',
+		image: '/images/gym-lab-plateformes.webp',
+		date: '2027-01-01',
+		dateLabel: '1er janvier 2027',
+		readTime: '3 min',
+		sections: [
+			{
+				heading: 'arrêter de deviner',
+				paragraphs: [
+					'Sans mesure, on s’entraîne souvent au ressenti. Un testing donne des chiffres objectifs : tu sais où tu en es, et tu sais ce qui progresse vraiment.',
+				],
+			},
+			{
+				heading: 'ce qu’on mesure au gym lab',
+				paragraphs: [
+					'Avec le k-power, on mesure la vitesse en musculation et sur des sprints de 10, 20 et 30 m. Avec les plateformes k-deltas, on mesure les sauts : hauteur, temps de vol, temps de contact au sol et force appliquée.',
+					'Avec le k-pull, on mesure la force isométrique, ce qui permet de repérer les asymétries entre le côté gauche et le côté droit.',
+				],
+			},
+			{
+				heading: 'ce que ça t’apporte',
+				paragraphs: [
+					'Un rapport PDF avec tes résultats et des recommandations personnalisées. Tu sais sur quoi travailler en priorité, et tu peux refaire les tests quelques mois plus tard pour vérifier tes progrès.',
+					'C’est utile pour les athlètes, les joueurs de club, les équipes entières, mais aussi pour toute personne curieuse de connaître ses vraies capacités.',
+				],
+			},
+		],
+	},
+
+	{
 		slug: 'le-fitness-est-dangereux',
 		title: 'le fitness est dangereux',
 		excerpt:
@@ -58,7 +251,6 @@ const FR: BlogPost[] = [
 		excerpt:
 			'Les réseaux sociaux montrent des physiques impressionnants, mais l’image, la génétique et parfois le dopage faussent souvent la comparaison. L’article invite à choisir des modèles réalistes.',
 		image: '/images/coaching-studio.webp',
-		coverImage: '/images/souleve-de-terre.webp',
 		date: '2025-05-12',
 		dateLabel: '12 mai 2025',
 		readTime: '5 min',
@@ -95,6 +287,199 @@ const FR: BlogPost[] = [
 ];
 
 const EN: BlogPost[] = [
+	{
+		slug: 'histoire-de-gym-room',
+		title: 'the story of gym room',
+		excerpt:
+			'How Gym Room, the private coaching studio in Versoix, came to be: the wish for a calm, well-equipped place dedicated to training, fifteen minutes from Geneva.',
+		image: '/images/studio-hex.webp',
+		date: '2027-01-01',
+		dateLabel: '1 January 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'the starting point',
+				paragraphs: [
+					'For years, I coached in fitness clubs and on athletics tracks. I learned a lot, but one thing kept coming back: it is hard to coach someone well amid noise, crowds and queues for machines.',
+					'I wanted a place where every session happens in calm, with all the equipment at hand, and where clients feel at ease as soon as they walk in.',
+				],
+			},
+			{
+				heading: 'small space, big impact',
+				paragraphs: [
+					'In July 2025, I opened Gym Room at Avenue Choiseul 19a in Versoix. The studio is deliberately compact: a strength room of about 20 m², a cardio area and a changing room with a shower.',
+					'Our motto, “small space, big impact”, sums it up: you do not need a thousand machines to progress, but quality equipment, a clear plan and a coach present at every rep.',
+				],
+			},
+			{
+				heading: 'one studio, three uses',
+				paragraphs: [
+					'Gym Room first hosts my private and duo coaching sessions, for fitness, strength training, strength & conditioning and athletics.',
+					'The studio is also rented to other independent coaches, who can train their own clients without paying monthly rent. And the Gym Lab measures strength, speed and jump with precision tools.',
+				],
+			},
+			{
+				heading: 'and now',
+				paragraphs: [
+					'The goal is the same as on day one: to offer Versoix and the Geneva region a place to train seriously, in a simple and friendly atmosphere.',
+					'To discover the studio, book a session online or message me on WhatsApp.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'mon-parcours-du-400m-haies-au-coaching',
+		title: 'my path: from the 400 m hurdles to coaching',
+		excerpt:
+			'Swiss elite-level athlete over 400 m and 400 m hurdles, then a coach in Versoix for ten years: the path that led me to open Gym Room.',
+		image: '/images/sprint-titouan-carre.webp',
+		coverImage: '/images/sprint-titouan.webp',
+		date: '2027-01-01',
+		dateLabel: '1 January 2027',
+		readTime: '5 min',
+		sections: [
+			{
+				heading: 'athletics first',
+				paragraphs: [
+					'It all started on the track. I ran the 400 m and 400 m hurdles up to Swiss elite level, two of the most demanding events in athletics: they take speed, strength, endurance and a strong mind.',
+					'The sport taught me training discipline, the importance of recovery and the value of a well-built plan. Everything I apply today with my clients.',
+				],
+			},
+			{
+				heading: 'on the other side of the fence',
+				paragraphs: [
+					'Alongside my career, I started coaching young athletes who shared the same passion. I was a J+S instructor at Versoix Athlétisme for almost ten years.',
+					'I then worked as athletics coach and strength & conditioning coach at the International School of Geneva, and ran physical tests for the US Terre Sainte football club.',
+				],
+			},
+			{
+				heading: 'the science behind training',
+				paragraphs: [
+					'To understand what I was doing on the field, I studied sport science at the University of Lausanne (Bachelor) and trained with Swiss Athletics, where I earned the coach B diploma.',
+					'This combination of field and university guides how I coach: proven methods, objective measurements and sessions adapted to each person.',
+				],
+			},
+			{
+				heading: 'gym room, the culmination',
+				paragraphs: [
+					'In 2025, I opened my own studio in Versoix. Today I coach people getting back into sport as well as athletes, such as Swiss marathon runner Jasper McDowell.',
+					'My goal: that everyone, whatever their level, gets the same seriousness as a high-level athlete.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'musculation-et-athletisme',
+		title: 'why strength training makes you faster',
+		excerpt:
+			'Many athletes fear that strength training will make them heavy. Done well, it is one of the best ways to run faster and get injured less.',
+		image: '/images/gym-lab-sprint.webp',
+		date: '2027-01-01',
+		dateLabel: '1 January 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'running is applying force',
+				paragraphs: [
+					'With every stride, your foot stays on the ground for only a fraction of a second. The more force you can apply in that short time, the further and faster you propel yourself.',
+					'Strength training builds exactly that: stronger muscles and a nervous system that recruits them faster.',
+				],
+			},
+			{
+				heading: 'strength, then power',
+				paragraphs: [
+					'First we build a strength base with movements such as squats, deadlifts and lunges. Then we turn it into power with faster exercises: jumps, throws, short sprints.',
+					'The aim is not to gain size, but to become stronger relative to your body weight.',
+				],
+			},
+			{
+				heading: 'fewer injuries',
+				paragraphs: [
+					'Strong hamstrings, calves and core handle the repeated impacts of running better. Targeted strengthening is one of the best insurances against common running injuries.',
+				],
+			},
+			{
+				heading: 'measure to progress',
+				paragraphs: [
+					'At the Gym Lab, we measure 10, 20 and 30 m sprints, jump height and strength. These benchmarks show whether the preparation is paying off and where to focus.',
+					'Whether you are a sprinter, a distance runner or a footballer, well-dosed strength work alongside your club will help you get faster.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'preparation-physique-c-est-quoi',
+		title: 'what is strength & conditioning?',
+		excerpt:
+			'Strength, speed, endurance, mobility: strength & conditioning builds the qualities your sport needs. What it is, and who it is for.',
+		image: '/images/halteres-rack.webp',
+		date: '2027-01-01',
+		dateLabel: '1 January 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'a simple definition',
+				paragraphs: [
+					'Strength & conditioning covers everything that makes the body better able to play a sport: strength, speed, power, endurance, mobility and resistance to injury.',
+					'It does not replace the technical training of your sport. It complements it, so you can train more, better and for longer.',
+				],
+			},
+			{
+				heading: 'who is it for?',
+				paragraphs: [
+					'For athletes and club players who want to step up, of course. But also for recreational athletes preparing a goal: a race, a ski season, a tournament.',
+					'And for young people, supervised, age-appropriate conditioning lays solid foundations for the future.',
+				],
+			},
+			{
+				heading: 'how it works',
+				paragraphs: [
+					'It starts with an assessment: your sport, your calendar, your injury history and, if needed, Gym Lab tests. Then we build a plan in cycles that ramps up before key events.',
+					'Sessions mix strengthening, speed and plyometric work, core and mobility, depending on what your sport needs.',
+				],
+			},
+			{
+				heading: 'and for clubs',
+				paragraphs: [
+					'A club can have a whole team tested at the start of the season to spot weaknesses and asymmetries, then retest to track progress.',
+					'To talk about it, message me on WhatsApp or visit the Strength & conditioning page.',
+				],
+			},
+		],
+	},
+	{
+		slug: 'pourquoi-faire-un-testing-sportif',
+		title: 'why get a sports performance test?',
+		excerpt:
+			'Sprint, jump, strength: measuring your physical qualities lets you train on what really matters. What we test at the Gym Lab, and what you get out of it.',
+		image: '/images/gym-lab-plateformes.webp',
+		date: '2027-01-01',
+		dateLabel: '1 January 2027',
+		readTime: '3 min',
+		sections: [
+			{
+				heading: 'stop guessing',
+				paragraphs: [
+					'Without measurement, we often train by feel. A test gives objective numbers: you know where you stand, and you know what is really improving.',
+				],
+			},
+			{
+				heading: 'what we measure at the gym lab',
+				paragraphs: [
+					'With the k-power, we measure velocity in strength exercises and over 10, 20 and 30 m sprints. With the k-deltas platforms, we measure jumps: height, flight time, ground contact time and applied force.',
+					'With the k-pull, we measure isometric strength, which reveals asymmetries between the left and right sides.',
+				],
+			},
+			{
+				heading: 'what you get',
+				paragraphs: [
+					'A PDF report with your results and personalised recommendations. You know what to work on first, and you can retest a few months later to check your progress.',
+					'It is useful for athletes, club players and whole teams, but also for anyone curious about their real capabilities.',
+				],
+			},
+		],
+	},
+
 	{
 		slug: 'le-fitness-est-dangereux',
 		title: 'fitness is dangerous',
@@ -140,7 +525,6 @@ const EN: BlogPost[] = [
 		excerpt:
 			'Social media shows impressive physiques, but image, genetics and sometimes doping often distort the comparison. The article invites you to choose realistic role models.',
 		image: '/images/coaching-studio.webp',
-		coverImage: '/images/souleve-de-terre.webp',
 		date: '2025-05-12',
 		dateLabel: '12 May 2025',
 		readTime: '5 min',
