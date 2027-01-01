@@ -27,6 +27,7 @@ export function SiteHeader() {
 			children: [
 				{ label: tr('Musculation', 'Strength training'), href: '/musculation' },
 				{ label: tr('Programme', 'Programme'), href: '/programme' },
+				{ label: tr('Préparation physique', 'Strength & conditioning'), href: '/preparation-physique' },
 				{ label: tr('Athlétisme', 'Athletics'), href: '/coach-athletisme-versoix' },
 			],
 		},

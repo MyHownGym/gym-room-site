@@ -8,8 +8,8 @@ import { Reveal } from '@/components/shared/reveal';
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Coaching à Versoix — musculation, programme en ligne & athlétisme | Gym Room',
-		description: 'Coaching sportif à Versoix, près de Genève : musculation en studio privé, programme personnalisé en ligne et coaching d’athlétisme, avec un coach diplômé universitaire.',
+		title: 'Coaching à Versoix — musculation, préparation physique, programme & athlétisme | Gym Room',
+		description: 'Coaching sportif à Versoix, près de Genève : musculation en studio privé, préparation physique pour sportifs et clubs, programme personnalisé en ligne et coaching d’athlétisme, avec un coach diplômé universitaire.',
 		image: 'https://www.gym-room.ch/images/coaching-founder.jpg',
 	});
 }
@@ -32,6 +32,14 @@ export default function CoachingPage() {
 			tag: tr('en ligne · app ekklo', 'online · ekklo app'),
 			title: tr('programme', 'programme'),
 			text: tr('Un programme 100 % personnalisé dans l’app, pour t’entraîner en autonomie à la maison ou en salle. Dès CHF 49.90 par mois.', 'A 100% personalised programme in the app, to train on your own at home or in the gym. From CHF 49.90 per month.'),
+		},
+		{
+			id: 'preparation-physique',
+			href: '/preparation-physique',
+			image: '/images/souleve-de-terre.webp',
+			tag: tr('sportifs · clubs · équipes', 'athletes · clubs · teams'),
+			title: tr('préparation physique', 'strength & conditioning'),
+			text: tr('Force, vitesse, puissance et prévention des blessures pour ton sport, avec des tests au Gym Lab pour suivre tes progrès.', 'Strength, speed, power and injury prevention for your sport, with Gym Lab tests to track your progress.'),
 		},
 		{
 			id: 'athletisme',
@@ -58,9 +66,9 @@ export default function CoachingPage() {
 			<section className="rail page-section coaching-hub">
 				<div className="section-heading">
 					<p className="eyebrow">{tr('choisis ton coaching', 'choose your coaching')}</p>
-					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('trois façons de progresser.', 'three ways to progress.')}</span></h2>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('quatre façons de progresser.', 'four ways to progress.')}</span></h2>
 				</div>
-				<div className="device-list">
+				<div className="device-list device-list-4">
 					{hub.map(item => (
 						<a className="device-row hub-card" href={item.href} key={item.href} id={item.id}>
 							<img loading="lazy" src={item.image} alt="" />

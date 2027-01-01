@@ -12,6 +12,7 @@ const STATIC_PATHS = [
 	'/coaching',
 	'/coach-sportif-geneve',
 	'/coach-athletisme-versoix',
+	'/preparation-physique',
 	'/musculation',
 	'/programme',
 	'/location-coach',

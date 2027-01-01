@@ -12,6 +12,8 @@ import { GOOGLE_MAPS_URL } from '@/lib/google-business';
 const SERVICES: [string, string][] = [
 	['Coaching sportif privé', '/coaching'],
 	['Duo coaching', '/coaching'],
+	['Préparation physique', '/preparation-physique'],
+	['Coaching d’athlétisme', '/coach-athletisme-versoix'],
 	['Gym Lab : tests de force et de performance', '/gym-lab'],
 	['Location de studio pour coachs', '/location-coach'],
 ];

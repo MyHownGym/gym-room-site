@@ -12,6 +12,7 @@ export default {
 		'/coaching',
 		'/coach-sportif-geneve',
 		'/coach-athletisme-versoix',
+		'/preparation-physique',
 		'/musculation',
 		'/programme',
 		'/location-coach',

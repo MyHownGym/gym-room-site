@@ -8,6 +8,7 @@ export default [
 	route('coaching', 'routes/coaching.tsx'),
 	route('coach-sportif-geneve', 'routes/coach-sportif-geneve.tsx'),
 	route('coach-athletisme-versoix', 'routes/coach-athletisme-versoix.tsx'),
+	route('preparation-physique', 'routes/preparation-physique.tsx'),
 	route('musculation', 'routes/musculation.tsx'),
 	route('programme', 'routes/programme.tsx'),
 	route('location-coach', 'routes/location-coach.tsx'),
