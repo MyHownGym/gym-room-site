@@ -25,7 +25,7 @@ const FAQ_EN = [
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
 		title: 'Remise en forme à Versoix & Genève — coaching privé, musculation | Gym Room',
-		description: 'Remise en forme et coaching musculation en studio privé à Versoix, près de Genève : technique, force, prise de muscle, perte de poids et retour de blessure. Séances d’1 h seul·e ou en duo avec un coach diplômé.',
+		description: 'Remise en forme et coaching musculation en studio privé à Versoix, pour Genève, Terre Sainte et Nyon, près de Genève : technique, force, prise de muscle, perte de poids et retour de blessure. Séances d’1 h seul·e ou en duo avec un coach diplômé.',
 		image: 'https://www.gym-room.ch/images/studio-hex.webp',
 		jsonLd: [
 			{
@@ -85,7 +85,7 @@ export default function MusculationPage() {
 				eyebrow={tr('remise en forme · versoix & genève', 'get fit · versoix & geneva')}
 				title={tr('remise en forme à versoix.', 'get fit in versoix.')}
 				intro={tr(
-					'Reprendre le sport, perdre du poids, te muscler ou retrouver la forme : une heure avec ton coach dans un studio privé et entièrement équipé, avec un programme construit pour toi.',
+					'Nouvelle année, nouvelles résolutions ? Reprendre le sport, perdre du poids, te muscler ou retrouver la forme : une heure avec ton coach dans un studio privé et entièrement équipé, avec un programme construit pour toi.',
 					'Getting back into sport, losing weight, building muscle or getting fit: one hour with your coach in a private, fully equipped studio, with a programme built for you.',
 				)}
 				image="/images/studio-hex.webp"

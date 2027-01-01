@@ -14,6 +14,50 @@ export type BlogPost = {
 
 const FR: BlogPost[] = [
 	{
+		slug: 'resolutions-remise-en-forme',
+		title: 'bonnes résolutions : comment tenir ta remise en forme',
+		excerpt:
+			'Janvier, c’est le mois des bonnes résolutions… et février celui des abandons. Cinq conseils simples pour te remettre en forme cette année et tenir sur la durée.',
+		image: '/images/studio-hex.webp',
+		date: '2027-01-01',
+		dateLabel: '1er janvier 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: '1. un objectif précis',
+				paragraphs: [
+					'« Me remettre au sport » est trop vague pour tenir. « M’entraîner deux fois par semaine jusqu’à fin mars » ou « courir 5 km sans m’arrêter en juin » donne une direction claire et un moyen de vérifier que tu avances.',
+				],
+			},
+			{
+				heading: '2. commencer petit',
+				paragraphs: [
+					'L’erreur classique de janvier : cinq séances la première semaine, des courbatures énormes, puis plus rien. Deux séances bien faites par semaine suffisent largement pour progresser quand on reprend.',
+				],
+			},
+			{
+				heading: '3. des créneaux fixes',
+				paragraphs: [
+					'La motivation varie, l’agenda beaucoup moins. Bloque tes séances comme des rendez-vous : mêmes jours, mêmes heures. Au bout de quelques semaines, ça devient une habitude.',
+				],
+			},
+			{
+				heading: '4. la force avant tout',
+				paragraphs: [
+					'Pour perdre du poids comme pour se sentir mieux, la musculation est une base solide : elle renforce le corps, protège les articulations et aide à garder les résultats. Le cardio vient en complément.',
+				],
+			},
+			{
+				heading: '5. ne pas rester seul',
+				paragraphs: [
+					'Un coach, un·e partenaire d’entraînement ou un programme suivi changent tout : quelqu’un t’attend, corrige tes mouvements et adapte la suite. C’est souvent ce qui fait la différence entre abandonner en février et être fier de soi en juin.',
+					'Au studio Gym Room à Versoix, entre Genève, Terre Sainte et Nyon, je t’accompagne en privé, en duo ou à distance. Écris-moi pour en parler.',
+				],
+			},
+		],
+	},
+
+	{
 		slug: 'histoire-de-gym-room',
 		title: 'l’histoire de gym room',
 		excerpt:
@@ -287,6 +331,50 @@ const FR: BlogPost[] = [
 ];
 
 const EN: BlogPost[] = [
+	{
+		slug: 'resolutions-remise-en-forme',
+		title: 'new year’s resolutions: how to stick to getting fit',
+		excerpt:
+			'January is the month of resolutions… and February the month of giving up. Five simple tips to get back in shape this year and keep it going.',
+		image: '/images/studio-hex.webp',
+		date: '2027-01-01',
+		dateLabel: '1 January 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: '1. a precise goal',
+				paragraphs: [
+					'“Get back into sport” is too vague to stick to. “Train twice a week until the end of March” or “run 5 km non-stop in June” gives a clear direction and a way to check you are progressing.',
+				],
+			},
+			{
+				heading: '2. start small',
+				paragraphs: [
+					'The classic January mistake: five sessions in the first week, huge soreness, then nothing. Two well-done sessions a week are plenty to progress when you are starting again.',
+				],
+			},
+			{
+				heading: '3. fixed slots',
+				paragraphs: [
+					'Motivation varies, your calendar much less. Block your sessions like appointments: same days, same times. After a few weeks, it becomes a habit.',
+				],
+			},
+			{
+				heading: '4. strength first',
+				paragraphs: [
+					'To lose weight as well as to feel better, strength training is a solid foundation: it strengthens the body, protects the joints and helps keep the results. Cardio comes on top.',
+				],
+			},
+			{
+				heading: '5. don’t go it alone',
+				paragraphs: [
+					'A coach, a training partner or a tracked programme changes everything: someone is waiting for you, corrects your movements and adapts what comes next. It is often the difference between giving up in February and being proud of yourself in June.',
+					'At the Gym Room studio in Versoix, between Geneva, Terre Sainte and Nyon, I coach privately, as a duo or remotely. Message me to talk about it.',
+				],
+			},
+		],
+	},
+
 	{
 		slug: 'histoire-de-gym-room',
 		title: 'the story of gym room',
