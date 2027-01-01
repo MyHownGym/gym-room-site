@@ -11,6 +11,7 @@ export default {
 		'/',
 		'/coaching',
 		'/coach-sportif-geneve',
+		'/coach-athletisme-versoix',
 		'/location-coach',
 		'/gym-lab',
 		'/studio',

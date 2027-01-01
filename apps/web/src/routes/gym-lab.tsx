@@ -6,16 +6,47 @@ import { PageHero } from '@/components/shared/page-hero';
 import { PricingCards, type PricingTier } from '@/components/shared/pricing-cards';
 import { Reveal } from '@/components/shared/reveal';
 
+const LAB_FAQ_FR = [
+	{ q: 'Qu’est-ce qu’un testing sportif ?', a: 'Un testing sportif mesure objectivement tes qualités physiques : vitesse, force, puissance, détente et asymétries entre les côtés. Les résultats servent à orienter ton entraînement et à suivre ta progression.' },
+	{ q: 'À qui s’adresse le testing du Gym Lab ?', a: 'Aux athlètes (sprint, demi-fond, sauts), aux footballeurs et sportifs de sports collectifs, aux coureurs, mais aussi aux personnes en reprise ou en retour de blessure qui veulent des repères chiffrés.' },
+	{ q: 'Que reçoit-on après un test ?', a: 'Tu reçois un rapport PDF détaillé avec tes résultats et des recommandations d’entraînement personnalisées. Le nombre de mesures dépend du pack choisi (3, 6 ou 9).' },
+	{ q: 'Proposez-vous des tests pour les clubs et les équipes ?', a: 'Oui. Gym Room a déjà réalisé des tests physiques pour l’USTS, le club de football de Terre Sainte. Contacte-moi pour organiser une session de testing pour ton équipe.' },
+];
+
+const LAB_FAQ_EN = [
+	{ q: 'What is sports testing?', a: 'Sports testing objectively measures your physical qualities: speed, strength, power, jump and left-right asymmetries. The results guide your training and track your progress.' },
+	{ q: 'Who is Gym Lab testing for?', a: 'Athletes (sprint, middle distance, jumps), footballers and team-sport players, runners, and people returning from a break or an injury who want measurable benchmarks.' },
+	{ q: 'What do I get after a test?', a: 'You receive a detailed PDF report with your results and personalised training recommendations. The number of measurements depends on the pack (3, 6 or 9).' },
+	{ q: 'Do you test clubs and teams?', a: 'Yes. Gym Room has already run physical tests for USTS, the Terre Sainte football club. Contact me to organise a testing session for your team.' },
+];
+
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Gym Lab — testing sportif à Versoix | Gym Room',
-		description: 'La cellule testing de Gym Room : trois appareils de mesure de précision (k-power, k-deltas, k-pull) pour tester ta force, ta vitesse et ton explosivité.',
+		title: 'Testing sportif à Versoix & Genève — force, vitesse, saut | Gym Lab',
+		description: 'Testing sportif de précision à Versoix, près de Genève : tests de force, de vitesse, de saut et d’asymétries (k-power, k-deltas, k-pull) avec rapport PDF. Pour athlètes, footballeurs, coureurs et sportifs de tous niveaux.',
 		image: 'https://www.gym-room.ch/images/home-gymlab.jpg',
+		jsonLd: [
+			{
+				'@context': 'https://schema.org',
+				'@type': 'Service',
+				name: 'Testing sportif — Gym Lab',
+				serviceType: 'Testing sportif et évaluation de la performance',
+				provider: { '@id': 'https://www.gym-room.ch/#gym-room' },
+				areaServed: ['Versoix', 'Genève', 'Terre Sainte', 'Coppet', 'Nyon'].map(name => ({ '@type': 'Place', name })),
+				offers: { '@type': 'Offer', price: '249', priceCurrency: 'CHF', description: 'k-pack 1d, dès CHF 249.–' },
+			},
+			{
+				'@context': 'https://schema.org',
+				'@type': 'FAQPage',
+				mainEntity: LAB_FAQ_FR.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
+			},
+		],
 	});
 }
 
 export default function GymLabPage() {
-	const { tr } = useLang();
+	const { lang, tr } = useLang();
+	const labFaq = lang === 'en' ? LAB_FAQ_EN : LAB_FAQ_FR;
 	const devices = [
 		{
 			image: '/images/gym-lab-sprint.webp',
@@ -76,10 +107,10 @@ export default function GymLabPage() {
 		<main className="theme-orange">
 			<PageHero
 				eyebrow="gym lab"
-				title={tr('la cellule testing de gym room.', 'the gym room testing cell.')}
+				title={tr('testing sportif à versoix.', 'sports testing in versoix.')}
 				intro={tr(
-					'Trois appareils de mesure de précision pour tester ta force, ta vitesse et ton explosivité. Les chiffres ne mentent pas.',
-					'Three precision measurement devices to test your strength, speed and explosiveness. Numbers do not lie.',
+					'La cellule testing de Gym Room, près de Genève : trois appareils de mesure de précision pour tester ta force, ta vitesse et ton explosivité. Pour athlètes, footballeurs, coureurs et sportifs de tous niveaux. Les chiffres ne mentent pas.',
+					'The Gym Room testing cell, near Geneva: three precision measurement devices to test your strength, speed and explosiveness. For athletes, footballers, runners and athletes of every level. Numbers do not lie.',
 				)}
 				image="/images/gym-lab-capteur.webp"
 			/>
@@ -120,6 +151,22 @@ export default function GymLabPage() {
 					)}</p>
 				</div>
 				<PricingCards tiers={tiers} />
+			</section>
+			</Reveal>
+			<Reveal direction="left">
+			<section className="rail page-section">
+				<div className="section-heading">
+					<p className="eyebrow">FAQ</p>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('Le testing sportif en questions.', 'Sports testing, answered.')}</span></h2>
+				</div>
+				<div className="faq-list">
+					{labFaq.map(item => (
+						<details className="faq-item" key={item.q}>
+							<summary className="faq-summary"><span>{item.q}</span></summary>
+							<p>{item.a}</p>
+						</details>
+					))}
+				</div>
 			</section>
 			</Reveal>
 		</main>
