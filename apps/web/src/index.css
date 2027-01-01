@@ -705,3 +705,4 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 .hero-image[src*="programme-hero"]{object-position:right center}
 .lab-motto-text{font-family:'Sackers Gothic Std',sans-serif;font-weight:500}
 .lab-motto-box span.lab-motto-text{font-family:'Sackers Gothic Std',sans-serif;font-weight:500;letter-spacing:.14em}
+.equipment-card img{aspect-ratio:1/1}
