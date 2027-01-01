@@ -23,6 +23,12 @@ type Pages = {
   "/coach-athletisme-versoix": {
     params: {};
   };
+  "/musculation": {
+    params: {};
+  };
+  "/programme": {
+    params: {};
+  };
   "/location-coach": {
     params: {};
   };
@@ -66,7 +72,7 @@ type Pages = {
 type RouteFiles = {
   "root.tsx": {
     id: "root";
-    page: "/" | "/coaching" | "/coach-sportif-geneve" | "/coach-athletisme-versoix" | "/location-coach" | "/gym-lab" | "/studio" | "/contact" | "/faq" | "/galerie" | "/blog" | "/blog/:slug" | "/mentions-legales" | "/politique-confidentialite" | "/sitemap.xml" | "/robots.txt";
+    page: "/" | "/coaching" | "/coach-sportif-geneve" | "/coach-athletisme-versoix" | "/musculation" | "/programme" | "/location-coach" | "/gym-lab" | "/studio" | "/contact" | "/faq" | "/galerie" | "/blog" | "/blog/:slug" | "/mentions-legales" | "/politique-confidentialite" | "/sitemap.xml" | "/robots.txt";
   };
   "routes/home.tsx": {
     id: "routes/home";
@@ -83,6 +89,14 @@ type RouteFiles = {
   "routes/coach-athletisme-versoix.tsx": {
     id: "routes/coach-athletisme-versoix";
     page: "/coach-athletisme-versoix";
+  };
+  "routes/musculation.tsx": {
+    id: "routes/musculation";
+    page: "/musculation";
+  };
+  "routes/programme.tsx": {
+    id: "routes/programme";
+    page: "/programme";
   };
   "routes/location-coach.tsx": {
     id: "routes/location-coach";
@@ -140,6 +154,8 @@ type RouteModules = {
   "routes/coaching": typeof import("./src/routes/coaching.tsx");
   "routes/coach-sportif-geneve": typeof import("./src/routes/coach-sportif-geneve.tsx");
   "routes/coach-athletisme-versoix": typeof import("./src/routes/coach-athletisme-versoix.tsx");
+  "routes/musculation": typeof import("./src/routes/musculation.tsx");
+  "routes/programme": typeof import("./src/routes/programme.tsx");
   "routes/location-coach": typeof import("./src/routes/location-coach.tsx");
   "routes/gym-lab": typeof import("./src/routes/gym-lab.tsx");
   "routes/studio": typeof import("./src/routes/studio.tsx");
