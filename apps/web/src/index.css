@@ -195,7 +195,7 @@ body.page-gym-lab .footer-map{background:linear-gradient(180deg,#fff1e8,white);b
 
 /* ===== Interior responsive ===== */
 @media(max-width:1199px){.feature-grid{grid-template-columns:repeat(2,1fr)}.pricing-grid{grid-template-columns:1fr 1fr 1fr}.zone-grid{grid-template-columns:1fr 1fr}.founder-section{grid-template-columns:1fr}.founder-image img{min-height:360px}.programme-section{grid-template-columns:1fr}.programme-image img{min-height:320px}.contact-layout{grid-template-columns:1fr}.blog-list{grid-template-columns:1fr}.legal{grid-template-columns:1fr}.device-list{grid-template-columns:1fr}.device-row img{min-height:200px}}
-.page-section.cta-band{max-width:1476px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+.page-section.cta-band{max-width:1520px;margin-left:auto;margin-right:auto;box-sizing:border-box}
 @media(max-width:1199px){.page-section.cta-band{margin-left:40px;margin-right:40px}}
 @media(max-width:639px){.page-section.cta-band{width:calc(100% - 48px);margin-left:auto;margin-right:auto}.page-hero,.page-hero-content{min-height:420px}.page-hero-content{padding:28px}.page-hero-content h1{font-size:28px}.page-hero-text h1{font-size:34px}.page-section{padding-top:48px}.feature-grid{grid-template-columns:1fr}.pricing-grid{grid-template-columns:1fr}.zone-grid{grid-template-columns:1fr}.founder-body h2{font-size:30px}.programme-body{padding:28px}.programme-body h2{font-size:28px}.cta-inner{padding:32px}.cta-inner h2{font-size:28px}.contact-form-panel,.contact-info-panel{padding:28px}.contact-form-panel h2{font-size:28px}.form-row{grid-template-columns:1fr}.galerie-grid{grid-template-columns:1fr 1fr}.galerie-tile img{height:200px}.article{padding-top:56px}.article h1{font-size:32px}.article-body h2{font-size:22px}.device-body{padding:24px}.device-body h3{font-size:24px}.credentials{flex-direction:column}.stat-row{gap:20px}.stat-num{font-size:36px}}
 
@@ -676,3 +676,5 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 .hub-card{color:#fff;text-decoration:none;min-height:420px}.hub-card .hub-more{display:inline-block;margin-top:14px;font-weight:700;font-size:15px;letter-spacing:.02em}.hub-card img[src*="sprint-titouan"]{object-position:center 30%}
 
 .article-top-back{display:inline-flex;align-items:center;gap:6px;margin-bottom:28px;padding:8px 16px;border-radius:999px;background:#005caa12;color:#005caa;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s}.article-top-back:hover{background:#005caa22}
+
+.page-section.cta-band:not(.rail){width:calc(100% - 80px);max-width:1520px;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}@media(max-width:639px){.page-section.cta-band:not(.rail){width:calc(100% - 48px)}}
