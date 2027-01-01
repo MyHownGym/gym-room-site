@@ -86,6 +86,26 @@ export function seo({ matches, location }: SeoArgs, input: SeoInput): MetaDescri
 		tags.push({ name: 'robots', content: 'noindex' });
 	}
 
+	const pathname = (input.path ?? location.pathname).replace(/\/+$/, '');
+	const hasBreadcrumb = [input.jsonLd ?? []].flat().some(block => (block as { '@type'?: string })['@type'] === 'BreadcrumbList');
+	if (origin && pathname && !input.noindex && !hasBreadcrumb) {
+		const segments = pathname.split('/').filter(Boolean);
+		const pageName = input.title.split(/ — | \| /)[0].trim();
+		const items = [{ name: 'Accueil', url: `${origin}/` }];
+		segments.forEach((segment, index) => {
+			const url = `${origin}/${segments.slice(0, index + 1).join('/')}`;
+			const isLast = index === segments.length - 1;
+			items.push({ name: isLast ? pageName : segment === 'blog' ? 'Blog' : segment.replace(/-/g, ' '), url });
+		});
+		tags.push({
+			'script:ld+json': {
+				'@context': 'https://schema.org',
+				'@type': 'BreadcrumbList',
+				itemListElement: items.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, item: item.url })),
+			},
+		});
+	}
+
 	for (const block of [input.jsonLd ?? []].flat()) {
 		tags.push({ 'script:ld+json': block });
 	}
