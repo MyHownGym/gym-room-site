@@ -23,6 +23,10 @@ const FAQ_FR = [
 		q: 'Faut-il déjà être sportif pour commencer ?',
 		a: 'Non. Les séances sont adaptées à ton niveau, du débutant complet à l’athlète de haut niveau, et à tes éventuelles blessures ou limitations.',
 	},
+	{
+		q: 'Proposez-vous de l’athlétisme pour Terre Sainte ?',
+		a: 'Oui : sprint, 400 m, haies et préparation physique, en individuel, par un ancien athlète élite suisse et entraîneur B Swiss Athletics. Plus d’infos sur la page Athlétisme.',
+	},
 ];
 
 const FAQ_EN = [
@@ -41,6 +45,10 @@ const FAQ_EN = [
 	{
 		q: 'Do I need to be fit already to start?',
 		a: 'No. Sessions are adapted to your level, from complete beginner to high-level athlete, and to any injuries or limitations.',
+	},
+	{
+		q: 'Do you offer athletics coaching for Terre Sainte?',
+		a: 'Yes: sprint, 400 m, hurdles and strength & conditioning, one-to-one, by a former Swiss elite athlete and Swiss Athletics coach B. More on the Athletics page.',
 	},
 ];
 

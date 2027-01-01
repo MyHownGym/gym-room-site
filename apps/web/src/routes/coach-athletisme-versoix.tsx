@@ -6,7 +6,7 @@ import { PageHero } from '@/components/shared/page-hero';
 import { CoachingPricing } from '@/components/services/coaching-pricing';
 import { CoachReferences } from '@/components/shared/coach-references';
 
-const AREAS = ['Versoix', 'Genève', 'Genthod', 'Bellevue', 'Collex-Bossy', 'Mies', 'Coppet', 'Terre Sainte', 'Nyon'];
+const AREAS = ['Versoix', 'Genève', 'Genthod', 'Bellevue', 'Collex-Bossy', 'Mies', 'Coppet', 'Terre Sainte', 'Founex', 'Commugny', 'Tannay', 'Chavannes-de-Bogis', 'Céligny', 'Nyon'];
 
 const FAQ_FR = [
 	{
@@ -20,6 +20,10 @@ const FAQ_FR = [
 	{
 		q: 'À partir de quel niveau et de quel âge ?',
 		a: 'Du coureur loisir à l’athlète de compétition. Pour les moins de 18 ans, le coaching se fait uniquement avec l’accord et la présence d’un parent.',
+	},
+	{
+		q: 'Venez-vous de Terre Sainte, Coppet ou Nyon ?',
+		a: 'Oui. Le studio Gym Room à Versoix est à quelques minutes de Mies et de Coppet et à environ 20 minutes de Nyon. C’est idéal en complément d’un club de Terre Sainte ou de La Côte.',
 	},
 	{
 		q: 'Peut-on mesurer ses progrès ?',
@@ -41,6 +45,10 @@ const FAQ_EN = [
 		a: 'From recreational runners to competitive athletes. For under-18s, coaching only takes place with a parent’s consent and presence.',
 	},
 	{
+		q: 'Do you cover Terre Sainte, Coppet or Nyon?',
+		a: 'Yes. The Gym Room studio in Versoix is a few minutes from Mies and Coppet and about 20 minutes from Nyon, ideal alongside a club in Terre Sainte or La Côte.',
+	},
+	{
 		q: 'Can I measure my progress?',
 		a: 'Yes, with the Gym Lab: timed 10, 20 and 30 m sprints, jump tests (Squat Jump, CMJ, Drop Jump) and strength tests, with a PDF report to track your progress.',
 	},
@@ -48,8 +56,8 @@ const FAQ_EN = [
 
 export function meta({ matches, location }: Route.MetaArgs) {
 	return seo({ matches, location }, {
-		title: 'Coach d’athlétisme à Versoix & Genève — sprint, 400 m, préparation | Gym Room',
-		description: 'Coaching d’athlétisme individuel à Versoix, près de Genève : sprint, 400 m, haies, vitesse, force et préparation physique, avec testing au Gym Lab. Par un ancien athlète élite suisse, entraîneur B Swiss Athletics.',
+		title: 'Coach athlétisme Versoix, Terre Sainte & Nyon — sprint, 400 m | Gym Room',
+		description: 'Coaching d’athlétisme individuel à Versoix, pour Terre Sainte, Coppet, Nyon et Genève : sprint, 400 m, haies, vitesse, force et préparation physique, avec testing au Gym Lab. Par un ancien athlète élite suisse, entraîneur B Swiss Athletics.',
 		image: 'https://www.gym-room.ch/images/sprint-titouan.webp',
 		jsonLd: [
 			{
@@ -106,7 +114,7 @@ export default function CoachAthletismePage() {
 	return (
 		<main>
 			<PageHero
-				eyebrow={tr('athlétisme · versoix & genève', 'athletics · versoix & geneva')}
+				eyebrow={tr('athlétisme · versoix, terre sainte & genève', 'athletics · versoix, terre sainte & geneva')}
 				title={tr('coach d’athlétisme à versoix.', 'athletics coach in versoix.')}
 				intro={tr(
 					'Sprint, 400 m, haies ou demi-fond : un coaching individuel pour progresser plus vite, en complément de ton club. Par un ancien athlète de niveau suisse élite, qui entraîne à Versoix depuis dix ans.',
