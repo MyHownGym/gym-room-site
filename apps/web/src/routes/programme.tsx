@@ -97,7 +97,7 @@ export default function ProgrammePage() {
 					'Un programme d’entraînement 100 % personnalisé, créé par ton coach et livré dans l’app Ekklo. À la maison, au studio ou dans ta salle, à ton rythme.',
 					'A 100% personalised training programme, created by your coach and delivered in the Ekklo app. At home, at the studio or in your gym, at your own pace.',
 				)}
-				image="/images/app-ekklo.webp"
+				image="/images/programme-hero.webp"
 			/>
 
 			<Reveal direction="left">
