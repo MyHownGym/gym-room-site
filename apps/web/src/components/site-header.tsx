@@ -27,6 +27,7 @@ export function SiteHeader() {
 			children: [
 				{ label: tr('Coaching présentiel', 'In-person coaching'), href: '/coaching#coaching-presentiel' },
 				{ label: tr('Programme', 'Programme'), href: '/coaching#programme' },
+				{ label: tr('Athlétisme', 'Athletics'), href: '/coach-athletisme-versoix' },
 			],
 		},
 		{ label: tr('Location coach', 'Studio rental'), href: '/location-coach' },

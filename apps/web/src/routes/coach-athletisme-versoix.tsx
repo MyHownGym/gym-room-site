@@ -2,6 +2,8 @@ import type { Route } from './+types/coach-athletisme-versoix';
 import { seo } from '@/lib/page-meta';
 import { useLang } from '@/lib/i18n';
 import { Reveal } from '@/components/shared/reveal';
+import { PageHero } from '@/components/shared/page-hero';
+import { CoachingPricing } from '@/components/services/coaching-pricing';
 import { CoachReferences } from '@/components/shared/coach-references';
 
 const AREAS = ['Versoix', 'Genève', 'Genthod', 'Bellevue', 'Collex-Bossy', 'Mies', 'Coppet', 'Terre Sainte', 'Nyon'];
@@ -75,46 +77,64 @@ export function meta({ matches, location }: Route.MetaArgs) {
 export default function CoachAthletismePage() {
 	const { lang, tr } = useLang();
 	const faq = lang === 'en' ? FAQ_EN : FAQ_FR;
+	const pillars = [
+		{
+			image: '/images/gym-lab-sprint.webp',
+			tag: tr('course', 'running'),
+			title: tr('technique de course', 'running technique'),
+			text: tr('Posture, appuis, départs, passage de haies : les détails qui font gagner des dixièmes, travaillés en séance individuelle.', 'Posture, foot strike, starts, hurdle clearance: the details that win tenths, worked on one-to-one.'),
+		},
+		{
+			image: '/images/gym-lab-plateformes.webp',
+			tag: tr('mesuré au gym lab', 'measured at the gym lab'),
+			title: tr('vitesse & puissance', 'speed & power'),
+			text: tr('Sprints, pliométrie et force-vitesse, suivis avec des mesures précises : sprints 10-20-30 m, Squat Jump, CMJ, Drop Jump.', 'Sprints, plyometrics and force-velocity, tracked with precise measurements: 10-20-30 m sprints, Squat Jump, CMJ, Drop Jump.'),
+		},
+		{
+			image: '/images/souleve-de-terre.webp',
+			tag: tr('salle', 'gym'),
+			title: tr('préparation physique', 'strength & conditioning'),
+			text: tr('Musculation adaptée à ta discipline, prévention des blessures, gainage et mobilité, pour encaisser la charge d’entraînement.', 'Strength training adapted to your event, injury prevention, core and mobility, to handle your training load.'),
+		},
+		{
+			image: '/images/app-ekklo.webp',
+			tag: tr('suivi', 'follow-up'),
+			title: tr('planification', 'planning'),
+			text: tr('Un plan construit autour de tes compétitions et de tes entraînements en club, avec tes séances et ton suivi dans l’app.', 'A plan built around your competitions and club sessions, with your workouts and follow-up in the app.'),
+		},
+	];
 	return (
 		<main>
-			<section className="rail page-hero-text">
-				<p className="eyebrow">{tr('athlétisme · versoix & genève', 'athletics · versoix & geneva')}</p>
-				<h1>{tr('coach d’athlétisme à versoix.', 'athletics coach in versoix.')}</h1>
-				<p className="page-hero-intro">{tr(
+			<PageHero
+				eyebrow={tr('athlétisme · versoix & genève', 'athletics · versoix & geneva')}
+				title={tr('coach d’athlétisme à versoix.', 'athletics coach in versoix.')}
+				intro={tr(
 					'Sprint, 400 m, haies ou demi-fond : un coaching individuel pour progresser plus vite, en complément de ton club. Par un ancien athlète de niveau suisse élite, qui entraîne à Versoix depuis dix ans.',
 					'Sprint, 400 m, hurdles or middle distance: individual coaching to progress faster, alongside your club. By a former Swiss elite-level athlete who has coached in Versoix for ten years.',
-				)}</p>
-				<div className="buttons" style={{ marginTop: 28 }}>
-					<a className="button primary" href="https://gym-room.setmore.com/" target="_blank" rel="noreferrer">{tr('Réserver une séance', 'Book a session')}</a>
-					<a className="button map-button" style={{ marginTop: 0, minHeight: 50 }} href="https://wa.me/41767124806" target="_blank" rel="noreferrer">WhatsApp</a>
-				</div>
-			</section>
+				)}
+				image="/images/gym-lab-sprint.webp"
+			/>
 
 			<Reveal direction="left">
 			<section className="rail page-section">
 				<div className="section-heading">
 					<p className="eyebrow">{tr('ce qu’on travaille', 'what we work on')}</p>
-					<h2>{tr('tout ce qui te rend plus rapide.', 'everything that makes you faster.')}</h2>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('tout ce qui te rend plus rapide.', 'everything that makes you faster.')}</span></h2>
+					<p>{tr(
+						'Chaque séance dure une heure, au studio Gym Room à Versoix, en individuel ou en duo avec un·e partenaire d’entraînement.',
+						'Each session lasts one hour, at the Gym Room studio in Versoix, one-to-one or as a duo with a training partner.',
+					)}</p>
 				</div>
-				<div className="coach-references">
-					<ul>
-						<li>
-							<strong>{tr('Technique de course', 'Running technique')}</strong>
-							<span>{tr('Posture, appuis, départs, passage de haies : les détails qui font gagner des dixièmes.', 'Posture, foot strike, starts, hurdle clearance: the details that win tenths.')}</span>
-						</li>
-						<li>
-							<strong>{tr('Vitesse & puissance', 'Speed & power')}</strong>
-							<span>{tr('Sprints, pliométrie et travail de force-vitesse, mesurés au Gym Lab (sprints 10-20-30 m, tests de saut).', 'Sprints, plyometrics and force-velocity work, measured at the Gym Lab (10-20-30 m sprints, jump tests).')}</span>
-						</li>
-						<li>
-							<strong>{tr('Préparation physique', 'Strength & conditioning')}</strong>
-							<span>{tr('Musculation adaptée à ta discipline, prévention des blessures, gainage et mobilité.', 'Strength training adapted to your event, injury prevention, core and mobility.')}</span>
-						</li>
-						<li>
-							<strong>{tr('Planification', 'Planning')}</strong>
-							<span>{tr('Un plan construit autour de tes compétitions et de tes entraînements en club, suivi dans l’app.', 'A plan built around your competitions and club sessions, tracked in the app.')}</span>
-						</li>
-					</ul>
+				<div className="device-list device-list-4">
+					{pillars.map(item => (
+						<article className="device-row" key={item.title} tabIndex={0}>
+							<img loading="lazy" src={item.image} alt="" />
+							<div className="device-body">
+								<h3>{item.title}</h3>
+								<p><span>{item.tag}</span>{item.text}</p>
+							</div>
+						</article>
+					))}
 				</div>
 			</section>
 			</Reveal>
@@ -140,17 +160,15 @@ export default function CoachAthletismePage() {
 
 			<Reveal direction="left">
 			<section className="rail page-section">
-				<div className="section-heading">
-					<p className="eyebrow">{tr('tarifs', 'prices')}</p>
-					<h2>{tr('séances & testing.', 'sessions & testing.')}</h2>
-					<p>{tr(
-						'Coaching individuel dès CHF 99.– la séance en pack (séance d’1 h à CHF 129.–), et testing sportif au Gym Lab dès CHF 249.– avec rapport PDF.',
-						'Individual coaching from CHF 99.– per session with a pack (1-hour session at CHF 129.–), and sports testing at the Gym Lab from CHF 249.– with a PDF report.',
-					)}</p>
-				</div>
-				<div className="buttons">
-					<a className="button primary" href="/coaching">{tr('Tarifs coaching', 'Coaching prices')}</a>
-					<a className="button map-button" style={{ marginTop: 0, minHeight: 50 }} href="/gym-lab">{tr('Testing Gym Lab', 'Gym Lab testing')}</a>
+				<div className="home-visit athletics-lab">
+					<div>
+						<h3>{tr('mesure ta progression au gym lab', 'measure your progress at the gym lab')}</h3>
+						<p>{tr(
+							'Sprints chronométrés, tests de saut et de force avec rapport PDF : idéal en début de saison pour fixer tes repères, puis pour vérifier que l’entraînement paie.',
+							'Timed sprints, jump and strength tests with a PDF report: ideal at the start of the season to set your benchmarks, then to check that training pays off.',
+						)}</p>
+					</div>
+					<a className="button primary" href="/gym-lab">{tr('Découvrir le testing', 'Discover testing')}</a>
 				</div>
 			</section>
 			</Reveal>
@@ -158,10 +176,10 @@ export default function CoachAthletismePage() {
 			<Reveal direction="right">
 			<section className="rail page-section">
 				<div className="section-heading">
-					<p className="eyebrow">{tr('zones desservies', 'areas served')}</p>
-					<h2>{tr('versoix, genève et terre sainte.', 'versoix, geneva and terre sainte.')}</h2>
-					<p>{AREAS.join(' · ')}</p>
+					<p className="eyebrow">{tr('tarifs', 'prices')}</p>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('séances d’une heure, seul ou en duo.', 'one-hour sessions, solo or duo.')}</span></h2>
 				</div>
+				<CoachingPricing />
 			</section>
 			</Reveal>
 
@@ -169,7 +187,7 @@ export default function CoachAthletismePage() {
 			<section className="rail page-section">
 				<div className="section-heading">
 					<p className="eyebrow">FAQ</p>
-					<h2>{tr('questions fréquentes.', 'frequently asked questions.')}</h2>
+					<h2><span style={{ fontSize: '32px', lineHeight: 'normal' }}>{tr('questions fréquentes.', 'frequently asked questions.')}</span></h2>
 				</div>
 				<div className="faq-list">
 					{faq.map(item => (
@@ -186,11 +204,11 @@ export default function CoachAthletismePage() {
 			<section className="page-section cta-band">
 				<div className="cta-inner cta-split">
 					<div className="cta-text">
-						<p className="eyebrow"><span style={{ color: 'rgb(255, 255, 255)' }}>{tr('passez à l’action', 'take action')}</span></p>
-						<h2>{tr('prêt à commencer ?', 'ready to start?')}</h2>
+						<p className="eyebrow"><span style={{ color: 'rgb(255, 255, 255)' }}>{tr('passe à l’action', 'take action')}</span></p>
+						<h2>{tr('prêt à aller plus vite ?', 'ready to get faster?')}</h2>
 						<p>{tr(
-							'Choisissez un créneau en ligne ou écrivez-moi sur WhatsApp, je réponds rapidement.',
-							'Pick a slot online or message me on WhatsApp, I reply quickly.',
+							'Réserve une séance en ligne ou écris-moi sur WhatsApp pour parler de tes objectifs de saison.',
+							'Book a session online or message me on WhatsApp to talk about your season goals.',
 						)}</p>
 					</div>
 					<div className="buttons">
