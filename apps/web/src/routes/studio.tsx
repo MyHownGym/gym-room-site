@@ -53,7 +53,7 @@ export default function StudioPage() {
 			],
 		},
 		{
-			image: '/images/studio-cardio.webp',
+			image: '/images/studio-velo.webp',
 			title: tr('cardio', 'cardio'),
 			items: [
 				tr('Vélo', 'Bike'),
