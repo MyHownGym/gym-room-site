@@ -19,7 +19,7 @@ export function HomeCoach() {
 					<CoachReferences />
 					<div className="buttons">
 						<a className="button primary" href="https://gym-room.setmore.com/" target="_blank" rel="noreferrer">{tr('Réserver une séance', 'Book a session')}</a>
-						<a className="button map-button" href="/coaching">{tr('Découvrir le coaching', 'Discover coaching')}</a>
+						<a className="button map-button" href="/coach">{tr('Découvrir ton coach', 'Meet your coach')}</a>
 					</div>
 				</div>
 			</div>

@@ -14,6 +14,7 @@ export default {
 		'/coach-sportif-nyon-terre-sainte',
 		'/coach-athletisme-versoix',
 		'/preparation-physique',
+		'/coach',
 		'/remise-en-forme',
 		'/programme',
 		'/location-coach',

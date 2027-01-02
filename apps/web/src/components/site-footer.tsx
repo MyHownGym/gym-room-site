@@ -26,6 +26,7 @@ export function SiteFooter() {
 							<h3 className="eyebrow">{tr('Navigation', 'Navigation')}</h3>
 							<a href="/">{tr('Accueil', 'Home')}</a>
 							<a href="/coaching">{tr('Coaching', 'Coaching')}</a>
+							<a href="/coach">{tr('Ton coach', 'Your coach')}</a>
 							<a href="/coach-sportif-geneve">{tr('Coach sportif Genève', 'Personal trainer Geneva')}</a>
 							<a href="/coach-sportif-nyon-terre-sainte">{tr('Coach sportif Terre Sainte & Nyon', 'Personal trainer Terre Sainte & Nyon')}</a>
 							<a href="/coach-athletisme-versoix">{tr('Coach athlétisme', 'Athletics coach')}</a>

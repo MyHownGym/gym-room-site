@@ -10,6 +10,7 @@ export default [
 	route('coach-sportif-nyon-terre-sainte', 'routes/coach-sportif-nyon-terre-sainte.tsx'),
 	route('coach-athletisme-versoix', 'routes/coach-athletisme-versoix.tsx'),
 	route('preparation-physique', 'routes/preparation-physique.tsx'),
+	route('coach', 'routes/coach.tsx'),
 	route('remise-en-forme', 'routes/musculation.tsx'),
 	route('programme', 'routes/programme.tsx'),
 	route('location-coach', 'routes/location-coach.tsx'),
