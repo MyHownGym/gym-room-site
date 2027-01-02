@@ -14,6 +14,44 @@ export type BlogPost = {
 
 const FR: BlogPost[] = [
 	{
+		slug: 'coach-independant-louer-une-salle',
+		title: 'coach indépendant : pourquoi louer une salle à l’heure',
+		excerpt:
+			'Tu es coach ou personal trainer indépendant dans la région de Genève ? Louer un studio à l’heure plutôt qu’un local à l’année : avantages, questions à se poser et ce que propose Gym Room à Versoix.',
+		image: '/images/studio-nuit.webp',
+		date: '2027-01-02',
+		dateLabel: '2 janvier 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'le casse-tête du lieu',
+				paragraphs: [
+					'Quand on se lance comme coach indépendant, la question du lieu arrive vite. Coacher en plein air ou à domicile a ses limites, les grandes salles n’acceptent pas toujours les coachs externes, et louer un local à l’année représente un loyer fixe, du matériel à acheter et un engagement lourd.',
+				],
+			},
+			{
+				heading: 'louer à l’heure : payer ce que tu utilises',
+				paragraphs: [
+					'La location à l’heure règle ce problème : tu paies uniquement les créneaux où tu coaches. Pas de loyer mensuel, pas de matériel à financer, pas d’engagement. C’est idéal pour démarrer, pour compléter une activité en plein air ou pour accueillir les clients qui veulent un cadre privé.',
+				],
+			},
+			{
+				heading: 'ce qu’il faut vérifier',
+				paragraphs: [
+					'Avant de choisir une salle, vérifie quelques points : le studio est-il privé pendant ta séance ou partagé ? Le matériel couvre-t-il tes séances types (rack, barres, haltères, cardio) ? Y a-t-il un vestiaire et une douche pour tes clients ? Le lieu est-il facile d’accès pour eux ? Et la réservation est-elle simple ?',
+				],
+			},
+			{
+				heading: 'ce que propose gym room',
+				paragraphs: [
+					'À Versoix, à environ 15 minutes de Genève, Gym Room se loue à l’heure : CHF 60.– la séance, et dès CHF 30.– avec les packs. Pendant ton créneau, le studio est réservé à toi et à tes clients, avec rack et station à poulie, barres, haltères réglables, banc, vélo, rameur, tapis, petit matériel, vestiaire et douche.',
+					'Tu gardes tes clients, tes tarifs et ta méthode. Pour voir les packs ou réserver, rends-toi sur la page Location coach.',
+				],
+			},
+		],
+	},
+
+	{
 		slug: 'resolutions-remise-en-forme',
 		title: 'bonnes résolutions : comment tenir ta remise en forme',
 		excerpt:
@@ -331,6 +369,44 @@ const FR: BlogPost[] = [
 ];
 
 const EN: BlogPost[] = [
+	{
+		slug: 'coach-independant-louer-une-salle',
+		title: 'independent coach: why rent a gym by the hour',
+		excerpt:
+			'Are you an independent coach or personal trainer in the Geneva area? Renting a studio by the hour instead of a space all year round: benefits, questions to ask and what Gym Room offers in Versoix.',
+		image: '/images/studio-nuit.webp',
+		date: '2027-01-02',
+		dateLabel: '2 January 2027',
+		readTime: '4 min',
+		sections: [
+			{
+				heading: 'the venue headache',
+				paragraphs: [
+					'When you start out as an independent coach, the question of where to train comes up fast. Outdoor or home coaching has its limits, big gyms don’t always accept outside coaches, and leasing a space all year means fixed rent, equipment to buy and a heavy commitment.',
+				],
+			},
+			{
+				heading: 'rent by the hour: pay for what you use',
+				paragraphs: [
+					'Hourly rental solves this: you only pay for the slots you coach. No monthly rent, no equipment to finance, no commitment. It is ideal to get started, to complement outdoor coaching or for clients who want a private setting.',
+				],
+			},
+			{
+				heading: 'what to check',
+				paragraphs: [
+					'Before choosing a gym, check a few points: is the studio private during your session or shared? Does the equipment cover your usual sessions (rack, bars, dumbbells, cardio)? Is there a changing room and shower for your clients? Is it easy for them to get to? And is booking simple?',
+				],
+			},
+			{
+				heading: 'what gym room offers',
+				paragraphs: [
+					'In Versoix, about 15 minutes from Geneva, Gym Room rents by the hour: CHF 60.– per session, from CHF 30.– with packs. During your slot the studio is reserved for you and your clients, with a rack and cable station, bars, adjustable dumbbells, bench, bike, rower, treadmill, small equipment, changing room and shower.',
+					'You keep your clients, your rates and your method. To see the packs or book, visit the Studio rental page.',
+				],
+			},
+		],
+	},
+
 	{
 		slug: 'resolutions-remise-en-forme',
 		title: 'new year’s resolutions: how to stick to getting fit',

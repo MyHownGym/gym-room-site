@@ -77,7 +77,7 @@ export function LocationPricing() {
 							<p className="offer-blurb">{plan.blurb[lang]}</p>
 							<ul>
 								<li>
-									{plan.sessions} {tr('séances de coaching de 1h d’une valeur de CHF', 'one-hour coaching sessions valued at CHF')} {BASE_PER_SESSION}.– {tr('chacune', 'each')}
+									{plan.sessions} {tr('heures de location d’une valeur de CHF', 'one-hour rental slots valued at CHF')} {BASE_PER_SESSION}.– {tr('chacune', 'each')}
 								</li>
 								<li>{tr('Accès studio privé', 'Private studio access')}</li>
 								<li>{tr('Matériel à disposition', 'Equipment available')}</li>

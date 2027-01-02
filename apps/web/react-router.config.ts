@@ -25,6 +25,7 @@ export default {
 		'/blog',
 		'/blog/le-fitness-est-dangereux',
 		'/blog/le-physique-des-reseaux',
+		'/blog/coach-independant-louer-une-salle',
 		'/blog/resolutions-remise-en-forme',
 		'/blog/histoire-de-gym-room',
 		'/blog/mon-parcours-du-400m-haies-au-coaching',

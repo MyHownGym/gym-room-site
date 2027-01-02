@@ -713,3 +713,11 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 .hero-rating strong{font-size:16px;font-weight:800;color:#005caa}
 @media(max-width:640px){.hero-rating{top:16px;right:16px;padding:8px 14px;font-size:12px;gap:8px}.hero-rating-stars{font-size:14px}.hero-rating strong{font-size:14px}}
 @media(max-width:640px){.hero-rating{position:static;align-self:flex-start;margin-bottom:12px}}
+
+.rent-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.rent-step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 28px 30px;box-shadow:0 12px 34px #1538430e}
+.rent-step-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#005caa;color:#fff;font-weight:800;font-size:17px}
+.rent-step h3{margin:18px 0 8px;font-size:20px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink,#153843)}
+.rent-step p{font-size:15px;line-height:26px;color:var(--muted)}
+.rent-more{margin-top:20px;font-size:15px;color:var(--muted)}.rent-more a{color:#005caa;font-weight:600;text-decoration:none}
+@media(max-width:900px){.rent-steps{grid-template-columns:1fr}}

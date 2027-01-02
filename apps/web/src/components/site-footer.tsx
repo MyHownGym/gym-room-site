@@ -28,7 +28,7 @@ export function SiteFooter() {
 							<a href="/coach-sportif-nyon-terre-sainte">{tr('Coach sportif Terre Sainte & Nyon', 'Personal trainer Terre Sainte & Nyon')}</a>
 							<a href="/coach-athletisme-versoix">{tr('Coach athlétisme', 'Athletics coach')}</a>
 							<a href="/preparation-physique">{tr('Préparation physique', 'Strength & conditioning')}</a>
-							<a href="/location-coach">{tr('Location coach', 'Studio rental')}</a>
+							<a href="/location-coach">{tr('Location salle pour coachs', 'Studio rental for coaches')}</a>
 							<a href="/gym-lab">Gym Lab</a>
 							<a href="/studio">{tr('Studio', 'Studio')}</a>
 						</div>
