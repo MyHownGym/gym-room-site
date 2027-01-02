@@ -6,6 +6,7 @@ import { Reviews } from '@/components/home/reviews';
 import { HomeCoach } from '@/components/home/coach';
 import { GymLab } from '@/components/home/gym-lab';
 import { Contact } from '@/components/home/contact';
+import { InstagramFeed } from '@/components/home/instagram-feed';
 import { Reveal } from '@/components/shared/reveal';
 import { GOOGLE_MAPS_URL } from '@/lib/google-business';
 
@@ -65,6 +66,7 @@ export default function HomePage() {
 			<Reveal direction="right"><HomeCoach /></Reveal>
 			<Reveal direction="right"><Reviews /></Reveal>
 			<Reveal direction="left"><GymLab /></Reveal>
+			<Reveal direction="up"><InstagramFeed /></Reveal>
 			<Reveal direction="right"><Contact /></Reveal>
 		</main>
 	);

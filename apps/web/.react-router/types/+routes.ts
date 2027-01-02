@@ -20,10 +20,19 @@ type Pages = {
   "/coach-sportif-geneve": {
     params: {};
   };
+  "/coach-sportif-nyon-terre-sainte": {
+    params: {};
+  };
   "/coach-athletisme-versoix": {
     params: {};
   };
-  "/musculation": {
+  "/preparation-physique": {
+    params: {};
+  };
+  "/coach": {
+    params: {};
+  };
+  "/remise-en-forme": {
     params: {};
   };
   "/programme": {
@@ -72,7 +81,7 @@ type Pages = {
 type RouteFiles = {
   "root.tsx": {
     id: "root";
-    page: "/" | "/coaching" | "/coach-sportif-geneve" | "/coach-athletisme-versoix" | "/musculation" | "/programme" | "/location-coach" | "/gym-lab" | "/studio" | "/contact" | "/faq" | "/galerie" | "/blog" | "/blog/:slug" | "/mentions-legales" | "/politique-confidentialite" | "/sitemap.xml" | "/robots.txt";
+    page: "/" | "/coaching" | "/coach-sportif-geneve" | "/coach-sportif-nyon-terre-sainte" | "/coach-athletisme-versoix" | "/preparation-physique" | "/coach" | "/remise-en-forme" | "/programme" | "/location-coach" | "/gym-lab" | "/studio" | "/contact" | "/faq" | "/galerie" | "/blog" | "/blog/:slug" | "/mentions-legales" | "/politique-confidentialite" | "/sitemap.xml" | "/robots.txt";
   };
   "routes/home.tsx": {
     id: "routes/home";
@@ -86,13 +95,25 @@ type RouteFiles = {
     id: "routes/coach-sportif-geneve";
     page: "/coach-sportif-geneve";
   };
+  "routes/coach-sportif-nyon-terre-sainte.tsx": {
+    id: "routes/coach-sportif-nyon-terre-sainte";
+    page: "/coach-sportif-nyon-terre-sainte";
+  };
   "routes/coach-athletisme-versoix.tsx": {
     id: "routes/coach-athletisme-versoix";
     page: "/coach-athletisme-versoix";
   };
+  "routes/preparation-physique.tsx": {
+    id: "routes/preparation-physique";
+    page: "/preparation-physique";
+  };
+  "routes/coach.tsx": {
+    id: "routes/coach";
+    page: "/coach";
+  };
   "routes/musculation.tsx": {
     id: "routes/musculation";
-    page: "/musculation";
+    page: "/remise-en-forme";
   };
   "routes/programme.tsx": {
     id: "routes/programme";
@@ -153,7 +174,10 @@ type RouteModules = {
   "routes/home": typeof import("./src/routes/home.tsx");
   "routes/coaching": typeof import("./src/routes/coaching.tsx");
   "routes/coach-sportif-geneve": typeof import("./src/routes/coach-sportif-geneve.tsx");
+  "routes/coach-sportif-nyon-terre-sainte": typeof import("./src/routes/coach-sportif-nyon-terre-sainte.tsx");
   "routes/coach-athletisme-versoix": typeof import("./src/routes/coach-athletisme-versoix.tsx");
+  "routes/preparation-physique": typeof import("./src/routes/preparation-physique.tsx");
+  "routes/coach": typeof import("./src/routes/coach.tsx");
   "routes/musculation": typeof import("./src/routes/musculation.tsx");
   "routes/programme": typeof import("./src/routes/programme.tsx");
   "routes/location-coach": typeof import("./src/routes/location-coach.tsx");
