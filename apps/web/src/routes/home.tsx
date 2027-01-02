@@ -46,7 +46,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 				},
 				geo: { '@type': 'GeoCoordinates', latitude: 46.2887866, longitude: 6.162691 },
 				hasMap: GOOGLE_MAPS_URL,
-				sameAs: [GOOGLE_MAPS_URL, 'https://www.instagram.com/gym_room.ch/', 'https://www.facebook.com/profile.php?id=61598444547840'],
+				sameAs: [GOOGLE_MAPS_URL, 'https://www.instagram.com/gym_room.ch/', 'https://www.facebook.com/gymroom.ch'],
 				areaServed: ['Versoix', 'Genthod', 'Bellevue', 'Mies', 'Coppet', 'Collex-Bossy', 'Genève', 'Terre Sainte', 'Founex', 'Commugny', 'Tannay', 'Nyon', 'La Côte'].map(name => ({ '@type': 'Place', name })),
 				makesOffer: SERVICES.map(([name, path]) => ({
 					'@type': 'Offer',

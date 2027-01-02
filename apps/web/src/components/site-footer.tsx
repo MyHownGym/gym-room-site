@@ -20,7 +20,7 @@ export function SiteFooter() {
 							<a href="https://wa.me/41767124806">076 712 48 06<br />{tr('WhatsApp uniquement', 'WhatsApp only')}</a>
 							<a href="mailto:info@gym-room.ch">info@gym-room.ch</a>
 							<a href="https://www.instagram.com/gym_room.ch/" target="_blank" rel="noreferrer">Instagram</a>
-							<a href="https://www.facebook.com/profile.php?id=61598444547840" target="_blank" rel="noreferrer">Facebook</a>
+							<a href="https://www.facebook.com/gymroom.ch" target="_blank" rel="noreferrer">Facebook</a>
 						</div>
 						<div>
 							<h3 className="eyebrow">{tr('Navigation', 'Navigation')}</h3>
