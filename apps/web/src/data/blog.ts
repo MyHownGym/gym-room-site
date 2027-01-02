@@ -45,7 +45,7 @@ const FR: BlogPost[] = [
 				heading: 'ce que propose gym room',
 				paragraphs: [
 					'À Versoix, à environ 15 minutes de Genève, Gym Room se loue à l’heure : CHF 60.– la séance, et dès CHF 30.– avec les packs. Pendant ton créneau, le studio est réservé à toi et à tes clients, avec rack et station à poulie, barres, haltères réglables, banc, vélo, rameur, tapis, petit matériel, vestiaire et douche.',
-					'Tu gardes tes clients, tes tarifs et ta méthode. Pour voir les packs ou réserver, rends-toi sur la page Location coach.',
+					'Tu gardes tes clients, tes tarifs et ta méthode. Pour voir les packs ou réserver, rends-toi sur la page [Location coach](/location-coach).',
 				],
 			},
 		],
@@ -89,7 +89,7 @@ const FR: BlogPost[] = [
 				heading: '5. ne pas rester seul',
 				paragraphs: [
 					'Un coach, un·e partenaire d’entraînement ou un programme suivi changent tout : quelqu’un t’attend, corrige tes mouvements et adapte la suite. C’est souvent ce qui fait la différence entre abandonner en février et être fier de soi en juin.',
-					'Au studio Gym Room à Versoix, entre Genève, Terre Sainte et Nyon, je t’accompagne en privé, en duo ou à distance. Écris-moi pour en parler.',
+					'Au studio Gym Room à Versoix, entre Genève, Terre Sainte et Nyon, je t’accompagne [en privé, en duo](/remise-en-forme) ou [à distance](/programme). Écris-moi pour en parler.',
 				],
 			},
 		],
@@ -209,7 +209,7 @@ const FR: BlogPost[] = [
 			{
 				heading: 'mesurer pour progresser',
 				paragraphs: [
-					'Au Gym Lab, on mesure les sprints sur 10, 20 et 30 m, la hauteur de saut et la force. Ces repères montrent si la préparation porte ses fruits et où concentrer l’effort.',
+					'Au [Gym Lab](/gym-lab), on mesure les sprints sur 10, 20 et 30 m, la hauteur de saut et la force. Ces repères montrent si la préparation porte ses fruits et où concentrer l’effort.',
 					'Que tu sois sprinteur, coureur de fond ou joueur de foot, un travail de force bien dosé, en complément de ton club, t’aidera à aller plus vite.',
 				],
 			},
@@ -250,7 +250,7 @@ const FR: BlogPost[] = [
 				heading: 'et pour les clubs',
 				paragraphs: [
 					'Un club peut faire tester toute une équipe en début de saison, pour repérer les points faibles et les asymétries, puis refaire les tests pour suivre la progression.',
-					'Pour en parler, écris-moi sur WhatsApp ou découvre la page Préparation physique.',
+					'Pour en parler, écris-moi sur WhatsApp ou découvre la page [Préparation physique](/preparation-physique).',
 				],
 			},
 		],
@@ -401,7 +401,7 @@ const EN: BlogPost[] = [
 				heading: 'what gym room offers',
 				paragraphs: [
 					'In Versoix, about 15 minutes from Geneva, Gym Room rents by the hour: CHF 60.– per session, from CHF 30.– with packs. During your slot the studio is reserved for you and your clients, with a rack and cable station, bars, adjustable dumbbells, bench, bike, rower, treadmill, small equipment, changing room and shower.',
-					'You keep your clients, your rates and your method. To see the packs or book, visit the Studio rental page.',
+					'You keep your clients, your rates and your method. To see the packs or book, visit the [Studio rental](/location-coach) page.',
 				],
 			},
 		],
@@ -445,7 +445,7 @@ const EN: BlogPost[] = [
 				heading: '5. don’t go it alone',
 				paragraphs: [
 					'A coach, a training partner or a tracked programme changes everything: someone is waiting for you, corrects your movements and adapts what comes next. It is often the difference between giving up in February and being proud of yourself in June.',
-					'At the Gym Room studio in Versoix, between Geneva, Terre Sainte and Nyon, I coach privately, as a duo or remotely. Message me to talk about it.',
+					'At the Gym Room studio in Versoix, between Geneva, Terre Sainte and Nyon, I coach [privately, as a duo](/remise-en-forme) or [remotely](/programme). Message me to talk about it.',
 				],
 			},
 		],
@@ -565,7 +565,7 @@ const EN: BlogPost[] = [
 			{
 				heading: 'measure to progress',
 				paragraphs: [
-					'At the Gym Lab, we measure 10, 20 and 30 m sprints, jump height and strength. These benchmarks show whether the preparation is paying off and where to focus.',
+					'At the [Gym Lab](/gym-lab), we measure 10, 20 and 30 m sprints, jump height and strength. These benchmarks show whether the preparation is paying off and where to focus.',
 					'Whether you are a sprinter, a distance runner or a footballer, well-dosed strength work alongside your club will help you get faster.',
 				],
 			},
@@ -606,7 +606,7 @@ const EN: BlogPost[] = [
 				heading: 'and for clubs',
 				paragraphs: [
 					'A club can have a whole team tested at the start of the season to spot weaknesses and asymmetries, then retest to track progress.',
-					'To talk about it, message me on WhatsApp or visit the Strength & conditioning page.',
+					'To talk about it, message me on WhatsApp or visit the [Strength & conditioning](/preparation-physique) page.',
 				],
 			},
 		],

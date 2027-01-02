@@ -50,6 +50,15 @@ export function loader({ params }: Route.LoaderArgs) {
 	return { slug: params.slug };
 }
 
+/** Turns `[label](/path)` in article text into a highlighted internal link. */
+function renderInline(text: string) {
+	const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+	return parts.map((part, index) => {
+		const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+		return match ? <a key={index} className="article-link" href={match[2]}>{match[1]}</a> : part;
+	});
+}
+
 export default function BlogPostPage({ loaderData }: Route.ComponentProps) {
 	const { lang, tr } = useLang();
 	const post = getPost(loaderData.slug, lang);
@@ -68,12 +77,12 @@ export default function BlogPostPage({ loaderData }: Route.ComponentProps) {
 					{post.sections.map(section => (
 						<section key={section.heading}>
 							<h2>{section.heading}</h2>
-							{section.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+							{section.paragraphs.map((p, i) => <p key={i}>{renderInline(p)}</p>)}
 						</section>
 					))}
 				</div>
 				<div className="article-back">
-					<a className="button glass" href="/blog">← {tr('Retour aux articles', 'Back to articles')}</a>
+					<a className="button primary" href="/blog">← {tr('Retour aux articles', 'Back to articles')}</a>
 				</div>
 			</article>
 			</Reveal>

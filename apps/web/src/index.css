@@ -722,3 +722,4 @@ body.page-gym-lab .get-app-logo{background:linear-gradient(110deg,#c2440a,#e05e1
 .rent-more{margin-top:20px;font-size:15px;color:var(--muted)}.rent-more a{color:#005caa;font-weight:600;text-decoration:none}
 @media(max-width:900px){.rent-steps{grid-template-columns:1fr}}
 @media(max-width:639px){.lab-motto-box span.lab-motto-text{font-size:clamp(14px,4.4vw,20px);letter-spacing:.06em;white-space:normal;text-overflow:clip;padding:20px 16px}.section-heading h2 span[style]{font-size:clamp(20px,6.6vw,32px)!important}.section-heading h2,.page-hero h1,h2,h3{overflow-wrap:break-word}html,body{overflow-x:hidden}}
+.article-link{color:#005caa;background:#005caa14;padding:1px 7px;border-radius:6px;font-weight:600;text-decoration:none;transition:background .2s}.article-link:hover{background:#005caa29}
