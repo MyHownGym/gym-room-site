@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { Mail, Instagram, MessageCircle, Menu, X } from 'lucide-react';
+import { Mail, Instagram, Facebook, MessageCircle, Menu, X } from 'lucide-react';
 import { useLang } from '@/lib/i18n';
 import { useSlidingPill, pillCss } from '@/hooks/use-sliding-pill';
 
@@ -97,6 +97,7 @@ export function SiteHeader() {
 					{langSwitch}
 					<a className="icon-link" href="mailto:info@gym-room.ch" aria-label="Email"><Mail size={18} /></a>
 					<a className="icon-link" href="https://www.instagram.com/gym_room.ch/" target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram size={18} /></a>
+					<a className="icon-link" href="https://www.facebook.com/profile.php?id=61598444547840" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} /></a>
 					<a className="icon-link" href="https://wa.me/41767124806" aria-label="WhatsApp"><MessageCircle size={18} /></a>
 					<a className="reserve-link" href="https://gym-room.setmore.com/" target="_blank" rel="noreferrer">{tr('Réserver', 'Book')}</a>
 				</div>
