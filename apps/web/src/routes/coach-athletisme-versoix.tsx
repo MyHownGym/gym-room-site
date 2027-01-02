@@ -199,7 +199,7 @@ export default function CoachAthletismePage() {
 				</div>
 				<div className="faq-list">
 					{faq.map(item => (
-						<details className="faq-item" key={item.q}>
+						<details className="faq-item" name="faq" key={item.q}>
 							<summary className="faq-summary"><span>{item.q}</span></summary>
 							<p>{item.a}</p>
 						</details>

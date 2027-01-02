@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import {
 	data,
 	isRouteErrorResponse,
@@ -134,6 +135,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
+	// One drawer open at a time: opening a <details> closes its open siblings.
+	useEffect(() => {
+		const onToggle = (event: Event) => {
+			const target = event.target as HTMLDetailsElement;
+			if (!(target instanceof HTMLDetailsElement) || !target.open) return;
+			const group = target.closest('.faq-list, section') ?? target.parentElement;
+			group?.querySelectorAll('details[open]').forEach(other => {
+				if (other !== target) (other as HTMLDetailsElement).open = false;
+			});
+		};
+		document.addEventListener('toggle', onToggle, true);
+		return () => document.removeEventListener('toggle', onToggle, true);
+	}, []);
+
 	return (
 		<LanguageProvider>
 			<SiteHeader />
